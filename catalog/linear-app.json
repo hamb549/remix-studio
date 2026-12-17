@@ -1,0 +1,546 @@
+{
+  "id": "linear-app",
+  "slug": "linear-app",
+  "name": "Linear",
+  "category": "SaaS",
+  "tagline": "Linear is the product development system for teams and agents.",
+  "description": "Linear is the product development system for teams and agents. Bring customers, plans, code, and reviews together in one purpose-built system. The page leads with “Where your teams plan, build, and review software”. 9 top-level sections, 6 colour tokens and 2 font families, read from the live DOM.",
+  "url": "https://linear.app/",
+  "poster": "/previews/linear-app.jpg",
+  "video": "/previews/linear-app.mp4",
+  "videoMaster": "/previews/linear-app-master.mp4",
+  "fullPage": "/previews/linear-app-full.jpg",
+  "kind": "live",
+  "credit": "Study of linear.app, captured 2026-12-10. Design and copy belong to linear.app.",
+  "capturedAt": "2026-12-10T19:10:47.634Z",
+  "stack": {
+    "framework": "Next.js",
+    "styling": "Custom CSS",
+    "animation": "CSS transitions and animations",
+    "cms": "No CMS detected",
+    "fontSource": "Self-hosted webfonts",
+    "hosting": "Cloudflare"
+  },
+  "design": {
+    "colors": [
+      {
+        "name": "Deep Ink",
+        "hex": "#08090A",
+        "role": "Page background"
+      },
+      {
+        "name": "Light Paper",
+        "hex": "#F7F8F8",
+        "role": "Body text"
+      },
+      {
+        "name": "Blue",
+        "hex": "#828FFF",
+        "role": "Accent, buttons and links"
+      },
+      {
+        "name": "Deep Ink",
+        "hex": "#23252A",
+        "role": "Borders and hairlines"
+      },
+      {
+        "name": "Light Paper",
+        "hex": "#FFFFFF",
+        "role": "Secondary surface"
+      },
+      {
+        "name": "Light Blue",
+        "hex": "#D0D6E0",
+        "role": "Secondary text"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Inter Variable",
+        "weights": [
+          400,
+          450,
+          500,
+          510,
+          590
+        ],
+        "role": "Headings and body",
+        "usage": "319 visible elements (a, span, li, button)",
+        "source": "Self-hosted font files"
+      },
+      {
+        "family": "Berkeley Mono",
+        "weights": [
+          400
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "1 visible elements (p)",
+        "source": "Self-hosted font files"
+      }
+    ],
+    "typeScale": [
+      {
+        "level": "H1",
+        "fontFamily": "Inter Variable",
+        "fontWeight": 590,
+        "size": 44,
+        "lineHeight": 44,
+        "letterSpacing": -0.44,
+        "usage": "normal case · \"Where your teams plan, build, and review software\""
+      },
+      {
+        "level": "H2",
+        "fontFamily": "Inter Variable",
+        "fontWeight": 590,
+        "size": 32,
+        "lineHeight": 40,
+        "letterSpacing": -0.16,
+        "usage": "normal case · \"Build on a shared foundation. Structured context for your software fac\""
+      },
+      {
+        "level": "H3",
+        "fontFamily": "Inter Variable",
+        "fontWeight": 590,
+        "size": 24,
+        "lineHeight": 32,
+        "letterSpacing": 0,
+        "usage": "normal case · \"Trip summary\""
+      },
+      {
+        "level": "Body",
+        "fontFamily": "Inter Variable",
+        "fontWeight": 400,
+        "size": 15,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "usage": "normal case · \"The trip summary is the last thing a rider sees, and right now it’s th\""
+      },
+      {
+        "level": "Caption",
+        "fontFamily": "Inter Variable",
+        "fontWeight": 510,
+        "size": 15,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "usage": "normal case · \"See announcementLearn more\""
+      }
+    ],
+    "spacing": [
+      {
+        "token": "1",
+        "px": 6,
+        "usage": "Seen 195 times as padding or gap"
+      },
+      {
+        "token": "2",
+        "px": 4,
+        "usage": "Seen 84 times as padding or gap"
+      },
+      {
+        "token": "3",
+        "px": 8,
+        "usage": "Seen 81 times as padding or gap"
+      },
+      {
+        "token": "4",
+        "px": 32,
+        "usage": "Seen 74 times as padding or gap"
+      },
+      {
+        "token": "5",
+        "px": 12,
+        "usage": "Seen 48 times as padding or gap"
+      },
+      {
+        "token": "6",
+        "px": 30,
+        "usage": "Seen 24 times as padding or gap"
+      }
+    ],
+    "radii": [
+      {
+        "token": "pill",
+        "px": 999,
+        "usage": "Seen 51 times"
+      },
+      {
+        "token": "sm",
+        "px": 6,
+        "usage": "Seen 23 times"
+      },
+      {
+        "token": "lg",
+        "px": 8,
+        "usage": "Seen 19 times"
+      },
+      {
+        "token": "lg",
+        "px": 20,
+        "usage": "Seen 9 times"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Primary",
+        "background": "#E5E5E6",
+        "text": "#08090A",
+        "border": "1px solid #E5E5E6",
+        "padding": "0px 12px",
+        "fontSize": 13,
+        "radius": 999,
+        "hover": "Transition on border, background-color, color, box-shadow, opacity, filter, transform for 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94); hover values not readable"
+      },
+      {
+        "name": "Filled",
+        "background": "#E5E5E6",
+        "text": "#08090A",
+        "border": "1px solid #E5E5E6",
+        "padding": "0px 16px",
+        "fontSize": 15,
+        "radius": 999,
+        "hover": "Transition on border, background-color, color, box-shadow, opacity, filter, transform for 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94); hover values not readable"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "641px",
+        "px": 641,
+        "note": "Media query found at min-width 641px"
+      },
+      {
+        "name": "769px",
+        "px": 769,
+        "note": "Media query found at min-width 769px"
+      },
+      {
+        "name": "1025px",
+        "px": 1025,
+        "note": "Media query found at min-width 1025px"
+      },
+      {
+        "name": "1281px",
+        "px": 1281,
+        "note": "Media query found at min-width 1281px"
+      },
+      {
+        "name": "1536px",
+        "px": 1536,
+        "note": "Media query found at min-width 1536px"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "linear-app-1",
+      "name": "Build on a shared foundation. Structured context for your software fac",
+      "order": 1,
+      "purpose": "First screen. The page makes its main promise here.",
+      "copy": "Build on a shared foundation. Structured context for your software factory. | Intake | Plan | Build | Review | BetaSignals. Understand what your customers actually want. | Signals. Understand what your customers actually want. | Documents. Turn ideas into concrete specs, PRDs, and shared context. | Issues, projects, initiatives. A clear hierarchy to organize product work.",
+      "typography": {
+        "fontFamily": "Inter Variable",
+        "fontWeight": 590,
+        "fontSize": 32,
+        "lineHeight": 40
+      },
+      "layout": {
+        "position": "1543px from the top, 1086px tall, 92% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 2 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/3207388a-ad25-4170-db43-45aae8f59400/f=auto,fit=scale-down,metadata=none",
+          "alt": "Build on a shared foundation. Structured context for your software fac (442x284)"
+        },
+        {
+          "kind": "image",
+          "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/b453ec5b-54ad-4c0b-f2cd-a70087a74a00/f=auto,fit=scale-down,metadata=none",
+          "alt": "Build on a shared foundation. Structured context for your software fac (442x434)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on border",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.25",
+          "note": "Hover or state change on div"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"The best place to build with AI. Start, steer, and review agent work.\". Detected motion: Transition on border."
+    },
+    {
+      "id": "linear-app-2",
+      "name": "The best place to build with AI. Start, steer, and review agent work.",
+      "order": 2,
+      "purpose": "Shows the main offer in a structured list or grid.",
+      "copy": "The best place to build with AI. Start, steer, and review agent work. | BetaWorkbench. A cloud IDE for all your agents. A single focussed interface to start, steer, and review agent work. | Workbench. A cloud IDE for all your agents. A single focussed interface to start, steer, and review agent work. | Linear Code. A cloud coding agent that already knows the work.",
+      "typography": {
+        "fontFamily": "Inter Variable",
+        "fontWeight": 590,
+        "fontSize": 32,
+        "lineHeight": 40
+      },
+      "layout": {
+        "position": "2629px from the top, 1046px tall, 92% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 2 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/805bfd78-92ee-4ab6-556a-09e84e208c00/f=auto,fit=scale-down,metadata=none",
+          "alt": "The best place to build with AI. Start, steer, and review agent work. (884x631)"
+        },
+        {
+          "kind": "image",
+          "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/d01b1e6f-84d2-450b-bcd5-445138b8bb00/f=auto,fit=scale-down,metadata=none",
+          "alt": "The best place to build with AI. Start, steer, and review agent work. (442x631)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on border",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.25",
+          "note": "Hover or state change on div"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Section 3\". Detected motion: Transition on filter."
+    },
+    {
+      "id": "linear-app-3",
+      "name": "Section 3",
+      "order": 3,
+      "purpose": "Section 3 of 9 on the live page.",
+      "copy": "With Linear’s context and coordination layer, we see our productivity materially improving.Chintan TurakhiaSenior Director, AI-Native Engineering, Coinbase | With Linear’s context and coordination layer, we see our productivity materially improving. | You have a choice between moving fast and moving with care. Linear helps us have both.Zack Reneau-WedeenHead of Product, Sierra | You have a choice between moving fast and moving with care. Linear helps us have both.",
+      "typography": {
+        "fontFamily": "Inter Variable",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "lineHeight": 24
+      },
+      "layout": {
+        "position": "3770px from the top, 487px tall, 92% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on filter",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.25",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Review more than just code. Understand what’s changed and why.\". Detected motion: Transition on border."
+    },
+    {
+      "id": "linear-app-4",
+      "name": "Review more than just code. Understand what’s changed and why.",
+      "order": 4,
+      "purpose": "Adds proof from customers or partners.",
+      "copy": "Review more than just code. Understand what’s changed and why. | BetaReview Agent. Go beyond code. Automatically review changes against the original intent and work behind it. | Review Agent. Go beyond code. Automatically review changes against the original intent and work behind it. | Guided Reviews & Diffs. A clear path through complex changes, with the issues and discussions behind them.",
+      "typography": {
+        "fontFamily": "Inter Variable",
+        "fontWeight": 590,
+        "fontSize": 32,
+        "lineHeight": 40
+      },
+      "layout": {
+        "position": "4352px from the top, 967px tall, 92% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 2 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/3018ee5f-6318-4683-ebcb-89cb9e701800/f=auto,fit=scale-down,metadata=none",
+          "alt": "Review more than just code. Understand what’s changed and why. (663x553)"
+        },
+        {
+          "kind": "image",
+          "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/35368d65-dcd8-46db-1e2c-9a0aa259dc00/f=auto,fit=scale-down,metadata=none",
+          "alt": "Review more than just code. Understand what’s changed and why. (663x434)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on border",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.25",
+          "note": "Hover or state change on div"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Self-driving product operations. Automate recurring workstreams.\". Detected motion: Transition on border."
+    },
+    {
+      "id": "linear-app-5",
+      "name": "Self-driving product operations. Automate recurring workstreams.",
+      "order": 5,
+      "purpose": "Shows the main offer in a structured list or grid.",
+      "copy": "Self-driving product operations. Automate recurring workstreams. | Autopilot. Ready-made workflows for triage, projects, and code review that keep work moving. | Automations. Run routine work across Linear and Slack, on a schedule or based on triggers.",
+      "typography": {
+        "fontFamily": "Inter Variable",
+        "fontWeight": 590,
+        "fontSize": 32,
+        "lineHeight": 40
+      },
+      "layout": {
+        "position": "5319px from the top, 1046px tall, 92% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 2 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/761b755f-289b-41ca-0d14-f2b325326100/f=auto,fit=scale-down,metadata=none",
+          "alt": "Self-driving product operations. Automate recurring workstreams. (663x631)"
+        },
+        {
+          "kind": "image",
+          "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/62c639a3-808d-4cb5-ad9a-425ffcf28f00/f=auto,fit=scale-down,metadata=none",
+          "alt": "Self-driving product operations. Automate recurring workstreams. (663x481)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on border",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.25",
+          "note": "Hover or state change on div"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"A platform you can build on\". Detected motion: Transition on filter."
+    },
+    {
+      "id": "linear-app-6",
+      "name": "A platform you can build on",
+      "order": 6,
+      "purpose": "Section 6 of 9 on the live page.",
+      "copy": "A platform you can build on | Integrations | Learn more→ | Linear MCP | Developer platform",
+      "typography": {
+        "fontFamily": "Inter Variable",
+        "fontWeight": 590,
+        "fontSize": 32,
+        "lineHeight": 40
+      },
+      "layout": {
+        "position": "6365px from the top, 575px tall, 92% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 2 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on filter",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.165",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Section 7\". Detected motion: Transition on filter."
+    },
+    {
+      "id": "linear-app-7",
+      "name": "Section 7",
+      "order": 7,
+      "purpose": "Section 7 of 9 on the live page.",
+      "copy": "Every month that we’ve used Linear, we’ve been able to find and report more bugs and fix them faster.Sam SipeHead of Engineering, Scale | Every month that we’ve used Linear, we’ve been able to find and report more bugs and fix them faster. | Our speed is intense and Linear helps us be action biased.Nik KoblovHead of Engineering, Ramp | Our speed is intense and Linear helps us be action biased. | Powering over 50,000 of the world’s most innovative companies | Customer stories→",
+      "typography": {
+        "fontFamily": "Inter Variable",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "lineHeight": 24
+      },
+      "layout": {
+        "position": "7023px from the top, 558px tall, 92% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on filter",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.25",
+          "note": "Hover or state change on a"
+        },
+        {
+          "name": "Transition on filter",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.165",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Built for the future. Available today.\". Detected motion: Transition on border."
+    },
+    {
+      "id": "linear-app-8",
+      "name": "Built for the future. Available today.",
+      "order": 8,
+      "purpose": "Section 8 of 9 on the live page.",
+      "copy": "Built for the future. Available today. | Get started | Talk to sales",
+      "typography": {
+        "fontFamily": "Inter Variable",
+        "fontWeight": 510,
+        "fontSize": 72,
+        "lineHeight": 72
+      },
+      "layout": {
+        "position": "7841px from the top, 222px tall, 92% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "flex, 1 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on border",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.25",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Core product\". Detected motion: Transition on color."
+    },
+    {
+      "id": "linear-app-9",
+      "name": "Core product",
+      "order": 9,
+      "purpose": "Shows the main offer in a structured list or grid.",
+      "copy": "Core product | Signals | Documents | Workbench | Linear Code | Agent platform | Reviews | Insights | Features | Linear Asks | Mobile | Security | Integrations | Pricing | Changelog | Company | About | Customers | Careers | Blog | Method | Quality | Brand | Resources | Switch | Download | DocumentationDocs | Developers | Status | Enterprise | Startups | Connect | Contact us | Community | X (Twitter) | GitHub | YouTube | Privacy | Terms | Other Policies",
+      "typography": {
+        "fontFamily": "Inter Variable",
+        "fontWeight": 510,
+        "fontSize": 13,
+        "lineHeight": 22
+      },
+      "layout": {
+        "position": "8261px from the top, 461px tall, 99% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "End of page."
+    }
+  ]
+}

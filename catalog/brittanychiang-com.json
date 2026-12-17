@@ -1,0 +1,438 @@
+{
+  "id": "brittanychiang-com",
+  "slug": "brittanychiang-com",
+  "name": "Brittany Chiang",
+  "category": "Portfolio",
+  "tagline": "Brittany Chiang is a software engineer who builds accessible, inclusive products and digital experiences for the web.",
+  "description": "Brittany Chiang is a software engineer who builds accessible, inclusive products and digital experiences for the web. The page leads with “Brittany Chiang”. 5 top-level sections, 5 colour tokens and 1 font families, read from the live DOM.",
+  "url": "https://brittanychiang.com/",
+  "poster": "/previews/brittanychiang-com.jpg",
+  "video": "/previews/brittanychiang-com.mp4",
+  "videoMaster": "/previews/brittanychiang-com-master.mp4",
+  "fullPage": "/previews/brittanychiang-com-full.jpg",
+  "kind": "live",
+  "credit": "Study of brittanychiang.com, captured 2026-12-10. Design and copy belong to brittanychiang.com.",
+  "capturedAt": "2026-12-10T19:24:25.583Z",
+  "stack": {
+    "framework": "Next.js",
+    "styling": "Custom CSS",
+    "animation": "CSS transitions and animations",
+    "cms": "No CMS detected",
+    "fontSource": "Self-hosted webfonts",
+    "hosting": "Vercel"
+  },
+  "design": {
+    "colors": [
+      {
+        "name": "Deep Blue",
+        "hex": "#0F172A",
+        "role": "Page background"
+      },
+      {
+        "name": "Blue",
+        "hex": "#94A3B8",
+        "role": "Body text"
+      },
+      {
+        "name": "Teal",
+        "hex": "#5EEAD4",
+        "role": "Accent, buttons and links"
+      },
+      {
+        "name": "Light Paper",
+        "hex": "#DDDDDD",
+        "role": "Borders and hairlines"
+      },
+      {
+        "name": "Amber",
+        "hex": "#EAB308",
+        "role": "Secondary surface"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Inter",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "role": "Headings and body",
+        "usage": "258 visible elements (a, h1, h2, p)",
+        "source": "Self-hosted font files"
+      }
+    ],
+    "typeScale": [
+      {
+        "level": "H1",
+        "fontFamily": "Inter",
+        "fontWeight": 700,
+        "size": 48,
+        "lineHeight": 48,
+        "letterSpacing": -1.2,
+        "usage": "normal case · \"Brittany Chiang\""
+      },
+      {
+        "level": "H2",
+        "fontFamily": "Inter",
+        "fontWeight": 500,
+        "size": 20,
+        "lineHeight": 28,
+        "letterSpacing": -0.5,
+        "usage": "normal case · \"Frontend Engineer\""
+      },
+      {
+        "level": "H3",
+        "fontFamily": "Inter",
+        "fontWeight": 500,
+        "size": 16,
+        "lineHeight": 22,
+        "letterSpacing": 0,
+        "usage": "normal case · \"Senior Frontend Engineer, Accessibility · Klaviyo\""
+      },
+      {
+        "level": "Body",
+        "fontFamily": "Inter",
+        "fontWeight": 400,
+        "size": 14,
+        "lineHeight": 21,
+        "letterSpacing": 0,
+        "usage": "normal case · \"Build, style, and ship high-quality websites, design systems, mobile a\""
+      }
+    ],
+    "spacing": [
+      {
+        "token": "1",
+        "px": 4,
+        "usage": "Seen 84 times as padding or gap"
+      },
+      {
+        "token": "2",
+        "px": 16,
+        "usage": "Seen 50 times as padding or gap"
+      },
+      {
+        "token": "3",
+        "px": 12,
+        "usage": "Seen 45 times as padding or gap"
+      },
+      {
+        "token": "4",
+        "px": 48,
+        "usage": "Seen 15 times as padding or gap"
+      },
+      {
+        "token": "5",
+        "px": 8,
+        "usage": "Seen 7 times as padding or gap"
+      },
+      {
+        "token": "6",
+        "px": 96,
+        "usage": "Seen 4 times as padding or gap"
+      }
+    ],
+    "radii": [
+      {
+        "token": "pill",
+        "px": 999,
+        "usage": "Seen 37 times"
+      },
+      {
+        "token": "sm",
+        "px": 4,
+        "usage": "Seen 23 times"
+      },
+      {
+        "token": "lg",
+        "px": 6,
+        "usage": "Seen 14 times"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Primary",
+        "background": "#EAB308",
+        "text": "#0F172A",
+        "border": "none",
+        "padding": "12px 16px",
+        "fontSize": 14,
+        "radius": 4,
+        "hover": "Transition on color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter for 0.15s cubic-bezier(0.4, 0, 0.2, 1); hover values not readable"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "640px",
+        "px": 640,
+        "note": "Media query found at min-width 640px"
+      },
+      {
+        "name": "768px",
+        "px": 768,
+        "note": "Media query found at min-width 768px"
+      },
+      {
+        "name": "1024px",
+        "px": 1024,
+        "note": "Media query found at min-width 1024px"
+      },
+      {
+        "name": "1280px",
+        "px": 1280,
+        "note": "Media query found at min-width 1280px"
+      },
+      {
+        "name": "1536px",
+        "px": 1536,
+        "note": "Media query found at min-width 1536px"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "brittanychiang-com-1",
+      "name": "Brittany Chiang",
+      "order": 1,
+      "purpose": "First screen. The page makes its main promise here.",
+      "copy": "Brittany Chiang | Frontend Engineer | I build accessible, pixel-perfect experiences for the web. | About | Experience | Projects | GitHub | LinkedIn | CodePen | Instagram | Goodreads",
+      "typography": {
+        "fontFamily": "Inter",
+        "fontWeight": 700,
+        "fontSize": 48,
+        "lineHeight": 48
+      },
+      "layout": {
+        "position": "0px from the top, 900px tall, 39% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "flex, 1 visible blocks, content centred and narrower than the window"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on a"
+        },
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on span"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"About me\". Detected motion: Transition on color."
+    },
+    {
+      "id": "brittanychiang-com-2",
+      "name": "About me",
+      "order": 2,
+      "purpose": "Explains who is behind the work.",
+      "copy": "Currently, I'm a Senior Frontend Engineer at Klaviyo, where I work on our design system and help build new products, like Composer. I lead engineering efforts across our component library and frontend platform, partnering closely with designers and engineers to ensure accessibility is built into the foundation of everything we ship. | Klaviyo | Composer | In my spare time, you can usually find me climbing, playing tennis, hanging out with my wife and two cats, or running around Hyrule searching for Korok seedsKorok seeds.",
+      "typography": {
+        "fontFamily": "Inter",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "lineHeight": 26
+      },
+      "layout": {
+        "position": "95px from the top, 370px tall, 42% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 1 visible blocks, content centred and narrower than the window"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on a"
+        },
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on span"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Work experience\". Detected motion: Transition on all."
+    },
+    {
+      "id": "brittanychiang-com-3",
+      "name": "Work experience",
+      "order": 3,
+      "purpose": "Shows the main offer in a structured list or grid.",
+      "copy": "2024 — PresentSenior Frontend Engineer, Accessibility · KlaviyoBuild and maintain critical components used to construct Klaviyo’s frontend, across the whole product. Work closely with cross-functional teams, including developers, designers, and product managers, to implement and advocate for best practices in web accessibility.JavaScriptTypeScriptReactStorybook | Senior Frontend Engineer, Accessibility · Klaviyo | Build and maintain critical components used to construct Klaviyo’s frontend, across the whole product. Work closely with cross-functional teams, including developers, designers, and product managers, to implement and advocate for best practices in web accessibility. | JavaScript | TypeScript | React | Storybook | Lead Engineer · UpstatementSenior EngineerEngineer | Lead Engineer · Upstatement | HTML & SCSS | Next.js | React Native | WordPress | Contentful | Node.js | PHP | July — Dec 2017UI Engineer Co-op · AppleDeveloped and styled interactive web apps for Apple Music, including the user interface of Apple Music’s embeddable web player widget for in-browser user authorization and full song playback.MusicKit.js9to5MacThe VergeEmberSCSSJavaScriptMusicKit.js | UI Engineer Co-op · Apple | Developed and styled interactive web apps for Apple Music, including the user interface of Apple Music’s embeddable web player widget for in-browser user authorization and full song playback. | MusicKit.js | 9to5Mac | The Verge | Ember | SCSS | 2016 — 2017Developer · Scout StudioColla",
+      "typography": {
+        "fontFamily": "Inter",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "lineHeight": 26
+      },
+      "layout": {
+        "position": "608px from the top, 1444px tall, 42% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 1 visible blocks, content centred and narrower than the window"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on div"
+        },
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on div"
+        },
+        {
+          "name": "Transition on transform",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on svg"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Selected projects\". Detected motion: Transition on all."
+    },
+    {
+      "id": "brittanychiang-com-4",
+      "name": "Selected projects",
+      "order": 4,
+      "purpose": "Shows the main offer in a structured list or grid.",
+      "copy": "Build a Spotify Connected AppVideo course that teaches how to build a web app with the Spotify Web API. Topics covered include the principles of REST APIs, user auth flows, Node, Express, React, Styled Components, and more. | Build a Spotify Connected App | Video course that teaches how to build a web app with the Spotify Web API. Topics covered include the principles of REST APIs, user auth flows, Node, Express, React, Styled Components, and more. | Spotify ProfileWeb app for visualizing personalized Spotify data. View your top artists, top tracks, recently played tracks, and detailed audio information about each track. Create and save new playlists of recommended tracks based on your existing playlists and more.719ReactExpressSpotify APIHeroku | Spotify Profile | Web app for visualizing personalized Spotify data. View your top artists, top tracks, recently played tracks, and detailed audio information about each track. Create and save new playlists of recommended tracks based on your existing playlists and more. | 719 | React | Express | Spotify API | Heroku | Halcyon ThemeMinimal dark blue theme for VS Code, Sublime Text, Atom, iTerm, and more.100k+ Installs | Halcyon Theme | Minimal dark blue theme for VS Code, Sublime Text, Atom, iTerm, and more. | 100k+ Installs | brittanychiang.com (v4)An old portfolio site built with Gatsby with 6k+ stars and 3k+ forks8,302GatsbyStyled ComponentsNetlify | brittanychiang.com (v4) | An old portfolio site built with Gatsby with 6k+ stars",
+      "typography": {
+        "fontFamily": "Inter",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "lineHeight": 26
+      },
+      "layout": {
+        "position": "2195px from the top, 784px tall, 42% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 1 visible blocks, content centred and narrower than the window"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://brittanychiang.com/_next/image?url=%2Fimages%2Fprojects%2Fcourse-card.png&w=640&q=75",
+          "alt": "Build a Spotify Connected App Newline course marketing card (140x79)"
+        },
+        {
+          "kind": "image",
+          "url": "https://brittanychiang.com/_next/image?url=%2Fimages%2Fprojects%2Fspotify-profile.png&w=640&q=75",
+          "alt": "Spotify Profile app homepage (140x79)"
+        },
+        {
+          "kind": "image",
+          "url": "https://brittanychiang.com/_next/image?url=%2Fimages%2Fprojects%2Fhalcyon.png&w=640&q=75",
+          "alt": "Halcyon Theme homepage hero with screenshot of VS Code editor (140x79)"
+        },
+        {
+          "kind": "image",
+          "url": "https://brittanychiang.com/_next/image?url=%2Fimages%2Fprojects%2Fv4.png&w=640&q=75",
+          "alt": "brittanychiang.com version 4 hero section (140x79)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on div"
+        },
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on div"
+        },
+        {
+          "name": "Transition on transform",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on svg"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Blog posts\". Detected motion: Transition on all."
+    },
+    {
+      "id": "brittanychiang-com-5",
+      "name": "Blog posts",
+      "order": 5,
+      "purpose": "Section 5 of 5 on the live page.",
+      "copy": "2026Welcome to the AI Parade | 2026 | Welcome to the AI Parade | 20245 Common Accessibility Pitfalls and How to Avoid Them | 2024 | 5 Common Accessibility Pitfalls and How to Avoid Them | 2020Integrating Algolia Search with WordPress Multisite | 2020 | Integrating Algolia Search with WordPress Multisite | 2019Building a Headless Mobile App CMS From Scratch | 2019 | Building a Headless Mobile App CMS From Scratch",
+      "typography": {
+        "fontFamily": "Inter",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "lineHeight": 26
+      },
+      "layout": {
+        "position": "3122px from the top, 459px tall, 42% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 1 visible blocks, content centred and narrower than the window"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://brittanychiang.com/_next/image?url=%2Fimages%2Fwriting%2Fai-parade.png&w=640&q=75",
+          "alt": "Welcome to Black Parade by My Chemical Romance text with \"Black\" changed to \"AI\" (140x79)"
+        },
+        {
+          "kind": "image",
+          "url": "https://brittanychiang.com/_next/image?url=%2Fimages%2Fwriting%2Fa11y.png&w=640&q=75",
+          "alt": "Accessibility icon (140x79)"
+        },
+        {
+          "kind": "image",
+          "url": "https://brittanychiang.com/_next/image?url=%2Fimages%2Fwriting%2Falgolia-search.jpeg&w=640&q=75",
+          "alt": "Telescope (140x79)"
+        },
+        {
+          "kind": "image",
+          "url": "https://brittanychiang.com/_next/image?url=%2Fimages%2Fwriting%2Fheadless.jpeg&w=640&q=75",
+          "alt": "Headless horseman (140x79)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on div"
+        },
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on div"
+        },
+        {
+          "name": "Transition on transform",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on svg"
+        }
+      ],
+      "transitionToNext": "End of page."
+    }
+  ]
+}

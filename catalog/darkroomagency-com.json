@@ -1,0 +1,478 @@
+{
+  "id": "darkroomagency-com",
+  "slug": "darkroomagency-com",
+  "name": "Darkroom",
+  "category": "Motion",
+  "tagline": "Darkroom is an AI-native growth marketing agency for consumer tech and CPG brands, running paid media, Amazon, TikTok Shop, creative and retention.",
+  "description": "Darkroom is an AI-native growth marketing agency for consumer tech and CPG brands, running paid media, Amazon, TikTok Shop, creative and retention. The page leads with ““The first AI-native advertising agency. Entrusted with commerce innovation by companies l”. 6 top-level sections, 4 colour tokens and 4 font families, read from the live DOM.",
+  "url": "https://www.darkroomagency.com/",
+  "poster": "/previews/darkroomagency-com.jpg",
+  "video": "/previews/darkroomagency-com.mp4",
+  "videoMaster": "/previews/darkroomagency-com-master.mp4",
+  "kind": "live",
+  "credit": "Study of darkroomagency.com, captured 2026-12-10. Design and copy belong to darkroomagency.com.",
+  "capturedAt": "2026-12-10T19:43:55.140Z",
+  "stack": {
+    "framework": "Framer",
+    "styling": "Custom CSS",
+    "animation": "Framer Motion",
+    "cms": "No CMS detected",
+    "fontSource": "Google Fonts",
+    "hosting": "Unknown hosting"
+  },
+  "design": {
+    "colors": [
+      {
+        "name": "Paper",
+        "hex": "#FFFFFF",
+        "role": "Page background"
+      },
+      {
+        "name": "Ink",
+        "hex": "#000000",
+        "role": "Body text"
+      },
+      {
+        "name": "Violet",
+        "hex": "#F000D0",
+        "role": "Accent, buttons and links"
+      },
+      {
+        "name": "Deep Ink",
+        "hex": "#0D0D0D",
+        "role": "Secondary surface"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Gt Planar Regular",
+        "weights": [
+          400
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "91 visible elements (p, button, span)",
+        "source": "Google Fonts, loaded over the network"
+      },
+      {
+        "family": "Darkroom Sans Display 400",
+        "weights": [
+          400,
+          500
+        ],
+        "role": "Headings and body",
+        "usage": "85 visible elements (p, h3, h2, label)",
+        "source": "Google Fonts, loaded over the network"
+      },
+      {
+        "family": "Sans Serif",
+        "weights": [
+          400
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "70 visible elements (a, li, button)",
+        "source": "Google Fonts, loaded over the network"
+      },
+      {
+        "family": "Stk Bureau Serif Book",
+        "weights": [
+          400
+        ],
+        "role": "Headings and body",
+        "usage": "15 visible elements (h1, h2, h3, p)",
+        "source": "Google Fonts, loaded over the network"
+      }
+    ],
+    "typeScale": [
+      {
+        "level": "H1",
+        "fontFamily": "STK Bureau Serif Book",
+        "fontWeight": 400,
+        "size": 28,
+        "lineHeight": 38,
+        "letterSpacing": -0.56,
+        "usage": "normal case · \"“The first AI-native advertising agency. Entrusted with commerce innov\""
+      },
+      {
+        "level": "H3",
+        "fontFamily": "STK Bureau Serif Book",
+        "fontWeight": 400,
+        "size": 24,
+        "lineHeight": 32,
+        "letterSpacing": 0,
+        "usage": "normal case · \"Creative Content\""
+      },
+      {
+        "level": "Body",
+        "fontFamily": "STK Bureau Serif Book",
+        "fontWeight": 400,
+        "size": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "usage": "normal case · \"On the cost side, both supply chain and workforce have been globalized\""
+      }
+    ],
+    "spacing": [
+      {
+        "token": "1",
+        "px": 8,
+        "usage": "Seen 258 times as padding or gap"
+      },
+      {
+        "token": "2",
+        "px": 10,
+        "usage": "Seen 237 times as padding or gap"
+      },
+      {
+        "token": "3",
+        "px": 4,
+        "usage": "Seen 125 times as padding or gap"
+      },
+      {
+        "token": "4",
+        "px": 16,
+        "usage": "Seen 121 times as padding or gap"
+      },
+      {
+        "token": "5",
+        "px": 24,
+        "usage": "Seen 60 times as padding or gap"
+      },
+      {
+        "token": "6",
+        "px": 5,
+        "usage": "Seen 57 times as padding or gap"
+      }
+    ],
+    "radii": [
+      {
+        "token": "md",
+        "px": 8,
+        "usage": "Seen 79 times"
+      },
+      {
+        "token": "sm",
+        "px": 6,
+        "usage": "Seen 54 times"
+      },
+      {
+        "token": "lg",
+        "px": 20,
+        "usage": "Seen 21 times"
+      },
+      {
+        "token": "lg",
+        "px": 4,
+        "usage": "Seen 15 times"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Primary",
+        "background": "#FFFFFF",
+        "text": "#0000EE",
+        "border": "none",
+        "padding": "4px 16px",
+        "fontSize": 12,
+        "radius": 8,
+        "hover": "No hover style found in computed CSS"
+      },
+      {
+        "name": "Filled",
+        "background": "#0D0D0D",
+        "text": "#FFFFFF",
+        "border": "none",
+        "padding": "0px 14px",
+        "fontSize": 12,
+        "radius": 8,
+        "hover": "No hover style found in computed CSS"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "810px",
+        "px": 810,
+        "note": "Media query found at min-width 810px"
+      },
+      {
+        "name": "960px",
+        "px": 960,
+        "note": "Media query found at min-width 960px"
+      },
+      {
+        "name": "1280px",
+        "px": 1280,
+        "note": "Media query found at min-width 1280px"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "darkroomagency-com-1",
+      "name": "Section 1",
+      "order": 1,
+      "purpose": "First screen. The page makes its main promise here.",
+      "copy": "“The first AI-native advertising agency. Entrusted with commerce innovation by companies like Adobe, Amazon, and Everlane.” | growthcreativedigital | growth | creative | digital | websitesbrandingretention | websites | branding | retention | Dedcool case study | Olipop case study | Evolv case study | We built our team around the biggest growth levers for today’s brands. | Creative Content | Creative is the single biggest lever for growth, and short-form video is where attention lives today. Most agencies treat creative as an afterthought. We treat it as the engine. Brand, design, and content production are in our DNA. Short-form video is central to almost all of our performance theses. | Omni-Channel Media Expertise | Growth doesn’t live in one channel anymore. We build and manage full-funnel media strategies across the sales channels that matter most to enterprise consumer brands: Amazon, TikTok Shop, retail, and your own ecommerce storefront. | Data & Measurement | Vertical AI | We built the agency for a post-AI world. That meant rebuilding our marketing teams from the ground up, investing in technology to give them maximum leverage. | Shadow, our AI sister company, is a universal commerce layer built for human-to-AI collaboration within consumer marketing teams. By building our human and AI teams together, we've consistently pushed the boundary of what the future of marketing teams looks like and what they can deliver. | creative content",
+      "typography": {
+        "fontFamily": "STK Bureau Serif Book",
+        "fontWeight": 400,
+        "fontSize": 28,
+        "lineHeight": 38
+      },
+      "layout": {
+        "position": "0px from the top, 3647px tall, 100% of the 1440px window",
+        "beside": "Side-by-side columns",
+        "structure": "flex, 3 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "video",
+          "url": "https://framerusercontent.com/assets/KaMrzeba32QPl7qdr9tsX9NPblY.mp4",
+          "alt": "Section 1 (1440x900)"
+        },
+        {
+          "kind": "video",
+          "url": "https://framerusercontent.com/assets/AC1gfpk7TY8mVwF3zWRENTgcK4.mp4",
+          "alt": "Section 1 (1440x900)"
+        },
+        {
+          "kind": "video",
+          "url": "https://framerusercontent.com/assets/gTcxaO9KuyQZGjnUUsMtqHCJnM.mp4",
+          "alt": "Section 1 (1440x900)"
+        },
+        {
+          "kind": "video",
+          "url": "https://framerusercontent.com/assets/6ypeas09TRtJdNiF2QWvuR2Br1M.mp4",
+          "alt": "Section 1 (1440x900)"
+        },
+        {
+          "kind": "video",
+          "url": "https://framerusercontent.com/assets/gNprjOzcD9jPzwK3R4d4GHxrzyE.mp4",
+          "alt": "Section 1 (1440x900)"
+        },
+        {
+          "kind": "video",
+          "url": "https://framerusercontent.com/assets/xgRrdnkzvC9IFP8YuFINQG4zIs.mp4",
+          "alt": "Section 1 (1440x900)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Framer Motion detected",
+          "duration": 0,
+          "delay": 0,
+          "easing": "driven by the library",
+          "note": "Scroll-linked reveals are present on the live page; exact timings are set in JavaScript."
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Growth marketing services across the entire customer journey\". Detected motion: none."
+    },
+    {
+      "id": "darkroomagency-com-2",
+      "name": "Growth marketing services across the entire customer journey",
+      "order": 2,
+      "purpose": "Shows the main offer in a structured list or grid.",
+      "copy": "Growth marketing services across the entire customer journey | Every Darkroom service is a module in one growth system. Start with a single channel or run the full stack as your full-service digital agency. | book a call | Growth Strategy | omnichannel roadmap | brand & category audit | GTM & launching planning | media mix modeling | \"Their Full Stack Market model helped us focus on efficiency and hit our EBITDA targets.\" | Chris Stella, CEO, ProHealth | learn more | Paid Media | paid social | connected TV | paid search | mobile | programmatic | retail media | social commerce | “Their media measurement perspective entirely changed our paid performance. The way they run media just makes a lot of sense for our brands.” | Greg Gschwend, Director of Digital Marketing, Anne Klein | Performance Creative | creative strategy | statics | short form video | AI advertisement | UGC | motion & GIFs | “We loved working with Darkroom. Their team consistently brought good ideas to the table.” | Steven Vigilante, Head of Growth, Olipop | Retention Marketing | email | SMS | lifecycle flows | loyalty programs | subscription | “The Darkroom team gave us killer strategies that upped our game and turned retention into a revenue powerhouse.” | Robert Cardiff, Co-founder, Laundry Sauce | AI Search | AIO strategy | SEO | GEO | AI search ads | agentic commerce | UCP | AI sentiment | content creation | “Darkroom helped us prepare for the paradigm shift in customer discovery. They deployed our first AI ",
+      "typography": {
+        "fontFamily": "STK Bureau Serif Book",
+        "fontWeight": 400,
+        "fontSize": 28,
+        "lineHeight": 38
+      },
+      "layout": {
+        "position": "3647px from the top, 3256px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "flex, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/wQLilq3Zbfc7QE4dcjdJScXU.png?width=292&height=188",
+          "alt": "Growth marketing services across the entire customer journey (146x94)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/onCWSPeduwcC6MjgsXukit8h4.png?width=193&height=188",
+          "alt": "Growth marketing services across the entire customer journey (87x94)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/bwE0HFaRoAtvfXquWMMdcIcU.png?width=292&height=188",
+          "alt": "Growth marketing services across the entire customer journey (146x94)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/CQHSNuQCj9HYbptVtUAPcMmtCo.jpg?width=399&height=390",
+          "alt": "Growth marketing services across the entire customer journey (87x94)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/pbzZ0blMl61VBHcjG7VSkp5jzwU.png?width=292&height=188",
+          "alt": "Growth marketing services across the entire customer journey (146x94)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/6DOYA465E8uBAWESYlmFpPrgDM.png?width=292&height=188",
+          "alt": "Growth marketing services across the entire customer journey (146x94)"
+        }
+      ],
+      "motions": [],
+      "transitionToNext": "Scroll continues into \"Our entire ecosystem is built around commerce and consumer\". Detected motion: none."
+    },
+    {
+      "id": "darkroomagency-com-3",
+      "name": "Our entire ecosystem is built around commerce and consumer",
+      "order": 3,
+      "purpose": "Section 3 of 6 on the live page.",
+      "copy": "Our entire ecosystem is built around commerce and consumer | ventureWe invest in the future of commerce | venture | We invest in the future of commerce | brand studioWe design digital experiences | brand studio | We design digital experiences | our process | our team | our services | observatory",
+      "typography": {
+        "fontFamily": "Darkroom Sans Display 400",
+        "fontWeight": 400,
+        "fontSize": 28,
+        "lineHeight": 38
+      },
+      "layout": {
+        "position": "6903px from the top, 1375px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "flex, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/3XVBfGBFeK9Li8SpRrqKu95jPMo.png?width=1204&height=1414",
+          "alt": "Our entire ecosystem is built around commerce and consumer (602x707)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/6WvqcStcvg7qTYg14P5m4xwIgqY.png?scale-down-to=512&width=726&height=324",
+          "alt": "Lovable logo, a Darkmatter portfolio company (250x112)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/70JdnD9mtcTdMGYusrCdzEUBzU.png?scale-down-to=2048&width=2160&height=2700",
+          "alt": "Our entire ecosystem is built around commerce and consumer (602x707)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/lfL8qKIec9OcADYrrednnsXzrw.png?width=440&height=558",
+          "alt": "Our process (234x298)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/FmtfOmLq2iJbCZZnD782Hq4M1Uk.png?scale-down-to=1024&width=1080&height=1440",
+          "alt": "Our team: Darkroom team members in conversation (234x298)"
+        },
+        {
+          "kind": "video",
+          "url": "https://framerusercontent.com/assets/rtWeEYHbi2ct62LpehqJVFNIUZU.mp4",
+          "alt": "Our entire ecosystem is built around commerce and consumer (234x298)"
+        }
+      ],
+      "motions": [],
+      "transitionToNext": "Scroll continues into \"Our founders describe our model\". Detected motion: none."
+    },
+    {
+      "id": "darkroomagency-com-4",
+      "name": "Our founders describe our model",
+      "order": 4,
+      "purpose": "Section 4 of 6 on the live page.",
+      "copy": "Our founders describe our model | Unmute | Our thesis on the advertising industry | Today, most marketers are underprepared for the tectonic shifts that are happening across the industry. | CMO tenure has been progressively decreasing to all-time lows for the past 10 years. Inflation, tariffs, and ballooning consumer credit are squeezing both brands and the people buying from them. We look at over 500 consumer marketing P&Ls annually. Margin is tight. Budget is tighter. Profit is hard to come by. | What we've found over the last decade is that most advertising programs are not positioned to deliver or track profit for advertisers. And so we think the next twelve to twenty-four months are crucial. The old playbooks no longer work. And yet everybody is slow to implement the changes that are essential to compete in the age of AI. | At Darkroom, we focus exclusively on commerce and the consumer marketing ecosystem. This thesis will speak to that market, but the macro trends apply broadly across other markets to tl. We hope this helps you understand where the puck is going and how to best position yourself for success. | We’re long overdue for a serious challenge to the status quo in advertising. | read more",
+      "typography": {
+        "fontFamily": "Darkroom Sans Display 400",
+        "fontWeight": 400,
+        "fontSize": 28,
+        "lineHeight": 38
+      },
+      "layout": {
+        "position": "8278px from the top, 1616px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "flex, 1 visible blocks"
+      },
+      "assets": [],
+      "motions": [],
+      "transitionToNext": "Scroll continues into \"Book a call with our team\". Detected motion: Transition on background."
+    },
+    {
+      "id": "darkroomagency-com-5",
+      "name": "Book a call with our team",
+      "order": 5,
+      "purpose": "Explains who is behind the work.",
+      "copy": "Book a call with our team | Name | Email | Phone | Company Name | What services are you interested in? | Please select the services... | Annual estimated media budget | Please select… | What are you inquiring about? | Ideal start date | Where did you hear about us? | Anything else you want us to know? | Book a Call",
+      "typography": {
+        "fontFamily": "Darkroom Sans Display 400",
+        "fontWeight": 400,
+        "fontSize": 28,
+        "lineHeight": 38
+      },
+      "layout": {
+        "position": "12471px from the top, 1546px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "flex, 1 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on background",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.12",
+          "note": "Hover or state change on div"
+        },
+        {
+          "name": "Transition on box-shadow",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on button"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"We’d love to partner with you & your team.\". Detected motion: Transition on color."
+    },
+    {
+      "id": "darkroomagency-com-6",
+      "name": "We’d love to partner with you & your team.",
+      "order": 6,
+      "purpose": "Explains who is behind the work.",
+      "copy": "We’d love to partner with you & your team. | book a call | New York, New YorkOur Hubs | New York, New York | Our Hubs | Join the DarksideCareers | Join the Darkside | Careers | Learn about DarkroomAbout | Learn about Darkroom | About | Follow the ObservatoryContent | Follow the Observatory | Content | Copyright Darkroom Digital LLC — 2026 | terms of service | privacy policy | sitemap | your privacy choices↗ | Youtube | Instagram | LinkedIn",
+      "typography": {
+        "fontFamily": "Darkroom Sans Display 400",
+        "fontWeight": 400,
+        "fontSize": 28,
+        "lineHeight": 38
+      },
+      "layout": {
+        "position": "14075px from the top, 560px tall, 100% of the 1440px window",
+        "beside": "Side-by-side columns",
+        "structure": "flex, 2 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/i9T3W2aCjkGjbQbPso9qLkp8.jpg?scale-down-to=1024&width=1080&height=540",
+          "alt": "New York skyline at dusk, seen from Darkroom's office (342x180)"
+        },
+        {
+          "kind": "image",
+          "url": "https://framerusercontent.com/images/JK9MYrO7ahU8uU4ncwZaEFHNSKo.jpg?scale-down-to=1024&width=879&height=1116",
+          "alt": "Two Darkroom team members talking by the office window (342x180)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on button"
+        },
+        {
+          "name": "Transition on transform",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on span"
+        }
+      ],
+      "transitionToNext": "End of page."
+    }
+  ]
+}

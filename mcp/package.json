@@ -1,0 +1,30 @@
+{
+  "name": "remix-studio-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP server for Remix Studio: study websites, read remix prompts, create brand kits and remixes.",
+  "type": "module",
+  "bin": {
+    "remix-studio-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/index.js --external:@modelcontextprotocol/sdk/* --tsconfig=tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

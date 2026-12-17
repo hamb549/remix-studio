@@ -1,0 +1,327 @@
+{
+  "id": "itsnicethat-com",
+  "slug": "itsnicethat-com",
+  "name": "It's Nice That",
+  "category": "Editorial",
+  "tagline": "Inspiring Creativity",
+  "description": "Inspiring Creativity 3 top-level sections, 5 colour tokens and 3 font families, read from the live DOM.",
+  "url": "https://www.itsnicethat.com/",
+  "poster": "/previews/itsnicethat-com.jpg",
+  "video": "/previews/itsnicethat-com.mp4",
+  "videoMaster": "/previews/itsnicethat-com-master.mp4",
+  "kind": "live",
+  "credit": "Study of itsnicethat.com, captured 2026-12-10. Design and copy belong to itsnicethat.com.",
+  "capturedAt": "2026-12-10T19:42:25.136Z",
+  "stack": {
+    "framework": "No framework detected",
+    "styling": "Custom CSS",
+    "animation": "CSS transitions and animations",
+    "cms": "No CMS detected",
+    "fontSource": "Self-hosted webfonts",
+    "hosting": "Cloudflare"
+  },
+  "design": {
+    "colors": [
+      {
+        "name": "Paper",
+        "hex": "#FFEDD1",
+        "role": "Page background"
+      },
+      {
+        "name": "Ink",
+        "hex": "#2B2B2B",
+        "role": "Body text"
+      },
+      {
+        "name": "Blue",
+        "hex": "#6219FF",
+        "role": "Accent, buttons and links"
+      },
+      {
+        "name": "Light Paper",
+        "hex": "#DDDDDD",
+        "role": "Borders and hairlines"
+      },
+      {
+        "name": "Light Paper",
+        "hex": "#F4F4F4",
+        "role": "Secondary surface"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Labil Variable",
+        "weights": [
+          400
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "68 visible elements (div, a, span)",
+        "source": "Self-hosted font files"
+      },
+      {
+        "family": "Labil",
+        "weights": [
+          400,
+          500
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "10 visible elements (a, button, span)",
+        "source": "Self-hosted font files"
+      },
+      {
+        "family": "Bradford",
+        "weights": [
+          400
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "6 visible elements (a, button)",
+        "source": "Self-hosted font files"
+      }
+    ],
+    "typeScale": [
+      {
+        "level": "H2",
+        "fontFamily": "Labil",
+        "fontWeight": 500,
+        "size": 13,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "usage": "normal case · \"The Nice FeedRefreshed 1d ago\""
+      },
+      {
+        "level": "H3",
+        "fontFamily": "Labil Variable",
+        "fontWeight": 400,
+        "size": 40,
+        "lineHeight": 48,
+        "letterSpacing": 1,
+        "usage": "normal case · \"One pen to rule them all: meet the calligrapher and map-maker behind T\""
+      },
+      {
+        "level": "Body",
+        "fontFamily": "Bradford",
+        "fontWeight": 400,
+        "size": 17,
+        "lineHeight": 25,
+        "letterSpacing": 0.09,
+        "usage": "normal case · \"25 years ago, Peter Jackson’s The Fellowship of the Ring ushered in th\""
+      }
+    ],
+    "spacing": [
+      {
+        "token": "1",
+        "px": 5,
+        "usage": "Seen 74 times as padding or gap"
+      },
+      {
+        "token": "2",
+        "px": 10,
+        "usage": "Seen 38 times as padding or gap"
+      },
+      {
+        "token": "3",
+        "px": 20,
+        "usage": "Seen 18 times as padding or gap"
+      },
+      {
+        "token": "4",
+        "px": 13,
+        "usage": "Seen 12 times as padding or gap"
+      },
+      {
+        "token": "5",
+        "px": 4,
+        "usage": "Seen 6 times as padding or gap"
+      },
+      {
+        "token": "6",
+        "px": 16,
+        "usage": "Seen 3 times as padding or gap"
+      }
+    ],
+    "radii": [
+      {
+        "token": "md",
+        "px": 75,
+        "usage": "Seen 3 times"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Primary",
+        "background": "#8147FF",
+        "text": "#FFFFFF",
+        "border": "none",
+        "padding": "0px 20px",
+        "fontSize": 13,
+        "radius": 75,
+        "hover": "No hover style found in computed CSS"
+      },
+      {
+        "name": "Filled",
+        "background": "#FFEDD1",
+        "text": "#2B2B2B",
+        "border": "none",
+        "padding": "13px 13px",
+        "fontSize": 11,
+        "radius": 0,
+        "hover": "No hover style found in computed CSS"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "768px",
+        "px": 768,
+        "note": "Media query found at min-width 768px"
+      },
+      {
+        "name": "1080px",
+        "px": 1080,
+        "note": "Media query found at min-width 1080px"
+      },
+      {
+        "name": "1400px",
+        "px": 1400,
+        "note": "Media query found at min-width 1400px"
+      },
+      {
+        "name": "1480px",
+        "px": 1480,
+        "note": "Media query found at min-width 1480px"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "itsnicethat-com-1",
+      "name": "Navigation",
+      "order": 1,
+      "purpose": "First screen. The page makes its main promise here.",
+      "copy": "Visual Research Department | Gift Guide | Events | New Talent Showcase | Menu | Advertising | Animation | Architecture | Art | Creative Industry | Digital | Event | Fashion | Film | Graphic Design | Illustration | Photography | Product Design | Publication | 3D | Book | Branding | Collage | Comic | Exhibition | Font | Food & Drink | Identity | Logo | Magazine | Music | Politics | Portrait | Poster | Sport | Sustainability | Technology | Typography | Web Design | Zine | About | Contact | Advertising Opportunities | Newsletters | Submit | Insights + Opinion | Projects + Creatives | Advice + Resources | Culture + Lifestyle | Nicer Tuesdays | The View From... | POV | Forward Thinking | Review of the Year | Ones to Watch 2025 | Jenny Brewer | Olivia Hingley | Ellis Tree | Paul Moore | Elizabeth Goodspeed",
+      "typography": {
+        "fontFamily": "Bradford",
+        "fontWeight": 400,
+        "fontSize": 11,
+        "lineHeight": 25
+      },
+      "layout": {
+        "position": "0px from the top, 160px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 2 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "background",
+          "url": "https://www.itsnicethat.com/",
+          "alt": "Section 1 (1440x900)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on transform",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.55",
+          "note": "Hover or state change on div"
+        },
+        {
+          "name": "Transition on background-color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in",
+          "note": "Hover or state change on div"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Section 2\". Detected motion: Transition on background-color."
+    },
+    {
+      "id": "itsnicethat-com-2",
+      "name": "Section 2",
+      "order": 2,
+      "purpose": "Section 2 of 3 on the live page.",
+      "copy": "One pen to rule them all: meet the calligrapher and map-maker behind The Lord of the Rings’ typographic worldbuilding | 25 years ago, Peter Jackson’s The Fellowship of the Ring ushered in the most celebrated series of fantasy films ever made. To celebrate the anniversary, It’s Nice That spoke to the person behind the letters, handwriting and maps that brought Tolkien’s words to life.3 days ago | 25 years ago, Peter Jackson’s The Fellowship of the Ring ushered in the most celebrated series of fantasy films ever made. To celebrate the anniversary, It’s Nice That spoke to the person behind the letters, handwriting and maps that brought Tolkien’s words to life. | Features | Graphic Design | ... | Club kids assemble – Gary Grimes on the nightlife inspirations of Madonna and Jordan Firstman9 hours ago | Club kids assemble – Gary Grimes on the nightlife inspirations of Madonna and Jordan Firstman | Work | Film | The illustration and type on Wedge’s Ojala packaging was hand drawn by a third generation Mexican signpainter11 hours ago | The illustration and type on Wedge’s Ojala packaging was hand drawn by a third generation Mexican signpainter | Boxing bubbles with Willem Dafoe: inside Conor Cunningham’s witty shoot with the legendary actor11 hours ago | Boxing bubbles with Willem Dafoe: inside Conor Cunningham’s witty shoot with the legendary actor | Photography | There weren’t any graphic design books that included kids – so Loredana Bontempi made her own11 hours ago | There weren’t",
+      "typography": {
+        "fontFamily": "Labil Variable",
+        "fontWeight": 400,
+        "fontSize": 40,
+        "lineHeight": 48
+      },
+      "layout": {
+        "position": "381px from the top, 14808px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 14 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://m.itsnicethat.com/original_images/QuillWritingBilboStyle.jpg?class=w1440",
+          "alt": "A close-up of a nib pen writing on textured paper. The ink forms the words “a Hobbit.” (1059x596)"
+        },
+        {
+          "kind": "image",
+          "url": "https://m.itsnicethat.com/original_images/club_kid_jordan_firstman_a24_poster_compressed.jpeg?class=w480",
+          "alt": "A movie poster for “Club Kid”, written and directed by Jordan Firstman. Two people are blurred in a haze of vibrant, rad (339x502)"
+        },
+        {
+          "kind": "image",
+          "url": "https://m.itsnicethat.com/original_images/9-Wedge_Ojala_Tamales.png?class=w480",
+          "alt": "A box of “Ojalá Poblano Calabacita Tamales” sits atop a vibrant arrangement of fresh produce. The box is surrounded by r (339x452)"
+        },
+        {
+          "kind": "image",
+          "url": "https://m.itsnicethat.com/original_images/OUTLANDER_WILLEM_DAFOE_3CUNNINGHAM.jpg?class=w480",
+          "alt": "Boxing bubbles with Willem Dafoe: inside Conor Cunningham’s witty shoot with the legendary actor (339x424)"
+        },
+        {
+          "kind": "image",
+          "url": "https://m.itsnicethat.com/original_images/Screenshot_2026-11-26_at_12.15.39.png?class=w480",
+          "alt": "A yellow book cover features bold red typography that reads “Doing Design With Kids”. Smaller text in the centre describ (339x431)"
+        },
+        {
+          "kind": "image",
+          "url": "https://m.itsnicethat.com/original_images/Still-SolarSystem-1920x1080.png?class=w480",
+          "alt": "A collage of abstract images and typography on a white background. The words “Solar System” appear in a bold black font  (339x191)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on background-color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in",
+          "note": "Hover or state change on div"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Section 3\". Detected motion: Transition on all."
+    },
+    {
+      "id": "itsnicethat-com-3",
+      "name": "Footer",
+      "order": 3,
+      "purpose": "Section 3 of 3 on the live page.",
+      "copy": "3rd Floor140 Old StreetLondon, EC1V 9BJ | +44 (0)20 7739 5222 | Insights + Opinion | Creatives + Projects | Advice + Resources | Culture + Lifestyle | Instagram | TikTok | LinkedIn | YouTube | Facebook | Twitter | Pinterest | About | Submit | Contact | Careers at It’s Nice That | Privacy Policy | Terms of Service | Advertising Opportunities | Insights | Newsletters | Diversity, Equity, Inclusion & Accessibility statement | Cookie Policy | Cookie Preferences | Residence | Creative Lives in Progress | If You Could Jobs | © It’s Nice That 2024 · Nice Face Logo © It’s Nice That",
+      "typography": {
+        "fontFamily": "Labil Variable",
+        "fontWeight": 400,
+        "fontSize": 15,
+        "lineHeight": 26
+      },
+      "layout": {
+        "position": "15190px from the top, 790px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "End of page."
+    }
+  ]
+}

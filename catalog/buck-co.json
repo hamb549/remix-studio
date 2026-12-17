@@ -1,0 +1,244 @@
+{
+  "id": "buck-co",
+  "slug": "buck-co",
+  "name": "Buck",
+  "category": "3D & Cinematic",
+  "tagline": "BUCK is a global creative company that brings brands, stories, and experiences to life through art, design, and technology.",
+  "description": "BUCK is a global creative company that brings brands, stories, and experiences to life through art, design, and technology. 2 top-level sections, 4 colour tokens and 1 font families, read from the live DOM.",
+  "url": "https://www.buck.co/",
+  "poster": "/previews/buck-co.jpg",
+  "video": "/previews/buck-co.mp4",
+  "videoMaster": "/previews/buck-co-master.mp4",
+  "fullPage": "/previews/buck-co-full.jpg",
+  "kind": "live",
+  "credit": "Study of buck.co, captured 2026-12-10. Design and copy belong to buck.co.",
+  "capturedAt": "2026-12-10T19:52:11.986Z",
+  "stack": {
+    "framework": "Next.js",
+    "styling": "Custom CSS",
+    "animation": "CSS transitions and animations",
+    "cms": "No CMS detected",
+    "fontSource": "System fonts",
+    "hosting": "Vercel"
+  },
+  "design": {
+    "colors": [
+      {
+        "name": "Teal",
+        "hex": "#526D69",
+        "role": "Page background"
+      },
+      {
+        "name": "Ink",
+        "hex": "#000000",
+        "role": "Body text"
+      },
+      {
+        "name": "Deep Ink",
+        "hex": "#000000",
+        "role": "Accent, buttons and links"
+      },
+      {
+        "name": "Light Paper",
+        "hex": "#DDDDDD",
+        "role": "Borders and hairlines"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Mabry",
+        "weights": [
+          100,
+          400,
+          600
+        ],
+        "role": "Headings and body",
+        "usage": "120 visible elements (a, button, p, div)",
+        "source": "System or custom font stack"
+      }
+    ],
+    "typeScale": [
+      {
+        "level": "H2",
+        "fontFamily": "Mabry",
+        "fontWeight": 100,
+        "size": 21,
+        "lineHeight": 30,
+        "letterSpacing": 0,
+        "usage": "normal case · \"J.P. Morgan Payments Creative Expression\""
+      },
+      {
+        "level": "H3",
+        "fontFamily": "Mabry",
+        "fontWeight": 400,
+        "size": 52,
+        "lineHeight": 52,
+        "letterSpacing": 0,
+        "usage": "normal case · \"LA→11:51 AM\""
+      },
+      {
+        "level": "Body",
+        "fontFamily": "Mabry",
+        "fontWeight": 100,
+        "size": 31,
+        "lineHeight": 43,
+        "letterSpacing": 0,
+        "usage": "normal case · \"BUCK is a global creative company that brings brands, stories, and exp\""
+      }
+    ],
+    "spacing": [
+      {
+        "token": "1",
+        "px": 21,
+        "usage": "Seen 51 times as padding or gap"
+      },
+      {
+        "token": "2",
+        "px": 43,
+        "usage": "Seen 29 times as padding or gap"
+      },
+      {
+        "token": "3",
+        "px": 11,
+        "usage": "Seen 11 times as padding or gap"
+      },
+      {
+        "token": "4",
+        "px": 54,
+        "usage": "Seen 4 times as padding or gap"
+      },
+      {
+        "token": "5",
+        "px": 129,
+        "usage": "Seen 3 times as padding or gap"
+      },
+      {
+        "token": "6",
+        "px": 151,
+        "usage": "Seen 1 times as padding or gap"
+      }
+    ],
+    "radii": [
+      {
+        "token": "pill",
+        "px": 999,
+        "usage": "Seen 1 times"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Primary",
+        "background": "#526D69",
+        "text": "#000000",
+        "border": "none",
+        "padding": "14px 24px",
+        "fontSize": 15,
+        "radius": 8,
+        "hover": "No button styles found on the page"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "px": 640,
+        "note": "Typical mobile breakpoint; no query readable"
+      },
+      {
+        "name": "lg",
+        "px": 1024,
+        "note": "Typical tablet breakpoint; no query readable"
+      },
+      {
+        "name": "xl",
+        "px": 1440,
+        "note": "Desktop capture width"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "buck-co-1",
+      "name": "J.P. Morgan Payments Creative Expression",
+      "order": 1,
+      "purpose": "First screen. The page makes its main promise here.",
+      "copy": "BUCK is a global creative company that brings brands, stories, and experiences to life through art, design, and technology. | WorkJ.P. Morgan Payments Creative ExpressionA unique brand expression for a legendary institution. | J.P. Morgan Payments Creative Expression | A unique brand expression for a legendary institution. | WorkKia AI AssistantAn identity for Kia's next-generation AI assistant. | Kia AI Assistant | An identity for Kia's next-generation AI assistant. | WorkDunkin'® MUNCHKINS® Holiday CampaignAll wrapped up and tied with a bow, just in time to let it snow. | Dunkin'® MUNCHKINS® Holiday Campaign | All wrapped up and tied with a bow, just in time to let it snow. | WorkLinkedIn CelebrationsA big glow-up for career celebrations. | LinkedIn Celebrations | A big glow-up for career celebrations. | WorkOura: Ring True to YouCelebrating what color makes possible with the Oura Ring 4 Ceramic. | Oura: Ring True to You | Celebrating what color makes possible with the Oura Ring 4 Ceramic. | WorkInstrumentl Brand IdentityAs Instrumentl expanded into an end-to-end grants platform, we created a brand system that reflects their energy. | Instrumentl Brand Identity | As Instrumentl expanded into an end-to-end grants platform, we created a brand system that reflects their energy. | WorkNothing, PlaygroundA launch film communicating Nothing's vision for Playground, their AI tool. | Nothing, Playground | A launch film communicating Nothing's vision for Playground, their AI tool. |",
+      "typography": {
+        "fontFamily": "Mabry",
+        "fontWeight": 100,
+        "fontSize": 21,
+        "lineHeight": 30
+      },
+      "layout": {
+        "position": "0px from the top, 4497px tall, 100% of the 1440px window",
+        "beside": "Side-by-side columns",
+        "structure": "grid, 8 columns, 12 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://cdn.sanity.io/images/uk7b627p/production/de23bc83ac74e595e685d01f1fe577ba080110a3-2076x1268.png?w=1400&q=75&auto=format&dpr=2",
+          "alt": "J.P. Morgan Payments Creative Expression (494x302)"
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.sanity.io/images/uk7b627p/production/c1e6662dc5af23f890ccffea336f6ef23417613f-1440x795.png?w=1400&q=75&auto=format&dpr=2",
+          "alt": "J.P. Morgan Payments Creative Expression (494x273)"
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.sanity.io/images/uk7b627p/production/60f241d05ef9bc9da63d1cbda4880d5667fc8d99-1920x1080.jpg?w=1400&q=75&auto=format&dpr=2",
+          "alt": "J.P. Morgan Payments Creative Expression (838x472)"
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.sanity.io/images/uk7b627p/production/7046f41fc8e6125fbfc6eda05e6214975debd4e6-3826x2160.png?w=1400&q=75&auto=format&dpr=2",
+          "alt": "J.P. Morgan Payments Creative Expression (838x473)"
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.sanity.io/images/uk7b627p/production/bccc82fafb506a8f314c0f344b8048f391387d95-1920x1080.png?w=1400&q=75&auto=format&dpr=2",
+          "alt": "J.P. Morgan Payments Creative Expression (494x278)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"LA→11:51 AM\". Detected motion: Transition on all."
+    },
+    {
+      "id": "buck-co-2",
+      "name": "LA→11:51 AM",
+      "order": 2,
+      "purpose": "Section 2 of 2 on the live page.",
+      "copy": "LA→11:51 AM | newbiz.la@buck.co | +1 213 623 0111 | NY→2:51 PM | newbiz.ny@buck.co | +1 212 668 0111 | SYD→6:51 AM | newbiz.syd@buck.co | +61 2 8318 3445 | AMS→8:51 PM | newbiz.ams@buck.co | 31 (0)20-3997137 | LDN→7:51 PM | newbiz.ldn@buck.co | Sign up for our newsletter — all fam, no spam. | Residence | LinkedIn | Instagram | Privacy Policy",
+      "typography": {
+        "fontFamily": "Mabry",
+        "fontWeight": 400,
+        "fontSize": 52,
+        "lineHeight": 52
+      },
+      "layout": {
+        "position": "4626px from the top, 1074px tall, 100% of the 1440px window",
+        "beside": "Side-by-side columns",
+        "structure": "flex, 3 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "End of page."
+    }
+  ]
+}

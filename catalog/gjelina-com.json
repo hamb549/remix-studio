@@ -1,0 +1,427 @@
+{
+  "id": "gjelina-com",
+  "slug": "gjelina-com",
+  "name": "Gjelina",
+  "category": "Restaurant",
+  "tagline": "Gjelina Group offers purpose-driven hospitality in Venice, CA.",
+  "description": "Gjelina Group offers purpose-driven hospitality in Venice, CA. From Gjelina and Gjusta Bakery to the Gjelina Foundation, we focus on produce-forward food and local Southern California partnerships. 6 top-level sections, 4 colour tokens and 4 font families, read from the live DOM.",
+  "url": "https://www.gjelina.com/",
+  "poster": "/previews/gjelina-com.jpg",
+  "video": "/previews/gjelina-com.mp4",
+  "videoMaster": "/previews/gjelina-com-master.mp4",
+  "fullPage": "/previews/gjelina-com-full.jpg",
+  "kind": "live",
+  "credit": "Study of gjelina.com, captured 2026-12-10. Design and copy belong to gjelina.com.",
+  "capturedAt": "2026-12-10T19:55:37.350Z",
+  "stack": {
+    "framework": "No framework detected",
+    "styling": "Custom CSS",
+    "animation": "CSS transitions and animations",
+    "cms": "No CMS detected",
+    "fontSource": "Google Fonts",
+    "hosting": "Unknown hosting"
+  },
+  "design": {
+    "colors": [
+      {
+        "name": "Paper",
+        "hex": "#F9E4C2",
+        "role": "Page background"
+      },
+      {
+        "name": "Ink",
+        "hex": "#000000",
+        "role": "Body text"
+      },
+      {
+        "name": "Red",
+        "hex": "#B44226",
+        "role": "Accent, buttons and links"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Solway",
+        "weights": [
+          400,
+          700
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "127 visible elements (a, li, button, p)",
+        "source": "Google Fonts, loaded over the network"
+      },
+      {
+        "family": "Anton",
+        "weights": [
+          400,
+          500
+        ],
+        "role": "Headings",
+        "usage": "23 visible elements (h1, a, h2, h4)",
+        "source": "Google Fonts, loaded over the network"
+      },
+      {
+        "family": "Launcher Icons V2",
+        "weights": [
+          400
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "3 visible elements (span)",
+        "source": "Google Fonts, loaded over the network"
+      },
+      {
+        "family": "Schibsted Grotesk",
+        "weights": [
+          400
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "2 visible elements (button, span)",
+        "source": "Google Fonts, loaded over the network"
+      }
+    ],
+    "typeScale": [
+      {
+        "level": "H1",
+        "fontFamily": "Anton",
+        "fontWeight": 400,
+        "size": 56,
+        "lineHeight": 62,
+        "letterSpacing": 0,
+        "usage": "uppercase · \"Home\""
+      },
+      {
+        "level": "H2",
+        "fontFamily": "Anton",
+        "fontWeight": 400,
+        "size": 44,
+        "lineHeight": 48,
+        "letterSpacing": 0,
+        "usage": "uppercase · \"THE GJELINA GROUP\""
+      },
+      {
+        "level": "Body",
+        "fontFamily": "Solway",
+        "fontWeight": 400,
+        "size": 19,
+        "lineHeight": 29,
+        "letterSpacing": 0,
+        "usage": "normal case · \"Built on the foundation of a family, Gjelina Group creates hospitality\""
+      }
+    ],
+    "spacing": [
+      {
+        "token": "1",
+        "px": 16,
+        "usage": "Seen 79 times as padding or gap"
+      },
+      {
+        "token": "2",
+        "px": 4,
+        "usage": "Seen 21 times as padding or gap"
+      },
+      {
+        "token": "3",
+        "px": 7,
+        "usage": "Seen 14 times as padding or gap"
+      },
+      {
+        "token": "4",
+        "px": 30,
+        "usage": "Seen 14 times as padding or gap"
+      },
+      {
+        "token": "5",
+        "px": 5,
+        "usage": "Seen 12 times as padding or gap"
+      },
+      {
+        "token": "6",
+        "px": 18,
+        "usage": "Seen 10 times as padding or gap"
+      }
+    ],
+    "radii": [
+      {
+        "token": "md",
+        "px": 50,
+        "usage": "Seen 1 times"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Primary",
+        "background": "#B44226",
+        "text": "#F9E4C2",
+        "border": "3px solid #B44226",
+        "padding": "7px 22px",
+        "fontSize": 14,
+        "radius": 0,
+        "hover": "Transition on all for 0.2s ease-in-out; hover values not readable"
+      },
+      {
+        "name": "Filled",
+        "background": "#B44226",
+        "text": "#F9E4C2",
+        "border": "3px solid #B44226",
+        "padding": "18px 40px",
+        "fontSize": 14,
+        "radius": 0,
+        "hover": "Transition on all for 0.2s ease-in-out; hover values not readable"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "px": 640,
+        "note": "Typical mobile breakpoint; no query readable"
+      },
+      {
+        "name": "lg",
+        "px": 1024,
+        "note": "Typical tablet breakpoint; no query readable"
+      },
+      {
+        "name": "xl",
+        "px": 1440,
+        "note": "Desktop capture width"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "gjelina-com-1",
+      "name": "Hero",
+      "order": 1,
+      "purpose": "First screen. The page makes its main promise here.",
+      "copy": "Slide 1 of 4 | Slide 2 of 4 | Playing hero gallery, press to pause images slides",
+      "typography": {
+        "fontFamily": "Solway",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "lineHeight": 24
+      },
+      "layout": {
+        "position": "164px from the top, 630px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 2 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "background",
+          "url": "https://images.getbento.com/accounts/45878c717a0379c3bf4a7f4912554929/media/images/88704pizza.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&crop=focalpoint&fp-x=0.5&fp-y=0.5",
+          "alt": "Section 1 (1440x630)"
+        },
+        {
+          "kind": "background",
+          "url": "https://images.getbento.com/accounts/45878c717a0379c3bf4a7f4912554929/media/images/62197room.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&crop=focalpoint&fp-x=0.5&fp-y=0.5",
+          "alt": "Section 1 (1440x630)"
+        },
+        {
+          "kind": "background",
+          "url": "https://images.getbento.com/accounts/45878c717a0379c3bf4a7f4912554929/media/images/3061wine.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&crop=focalpoint&fp-x=0.5&fp-y=0.5",
+          "alt": "Section 1 (1440x630)"
+        },
+        {
+          "kind": "background",
+          "url": "https://images.getbento.com/accounts/45878c717a0379c3bf4a7f4912554929/media/images/92498Gjelina_Oct_2018_270-10-11-min.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&crop=focalpoint&fp-x=0.5&fp-y=0.5",
+          "alt": "Section 1 (1440x630)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on opacity",
+          "duration": 2,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on li"
+        },
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on button"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"About\". Detected motion: none."
+    },
+    {
+      "id": "gjelina-com-2",
+      "name": "About",
+      "order": 2,
+      "purpose": "Explains who is behind the work.",
+      "copy": "About | Gjelina opened on Venice’s Abbot Kinney Boulevard in 2008, serving locally-sourced, produce-forward food and becoming a staple in the community. Across our family of restaurants, our menus are guided by conversations and long-standing relationships with farmers, local ranchers, fishermen, and co-ops.",
+      "typography": {
+        "fontFamily": "Anton",
+        "fontWeight": 400,
+        "fontSize": 56,
+        "lineHeight": 62
+      },
+      "layout": {
+        "position": "794px from the top, 332px tall, 83% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 2 visible blocks"
+      },
+      "assets": [],
+      "motions": [],
+      "transitionToNext": "Scroll continues into \"GJELINA VENICE\". Detected motion: Transition on color."
+    },
+    {
+      "id": "gjelina-com-3",
+      "name": "GJELINA VENICE",
+      "order": 3,
+      "purpose": "Section 3 of 6 on the live page.",
+      "copy": "GJELINA VENICE | 1429 Abbot Kinney Blvd.Venice CA 90291 | Phone:310.450.1429 | Email:info@gjelina.com | Hours:Breakfast: Monday-Friday 9am-10:30aLunch: Monday-Friday 11:30am-2:30pmBrunch: Weekends 9am-2:30pmAfternoon Menu: Daily 2:30pm-4:30pmDinner: Daily 5pm-10:30pm | Make a Reservation | GJELINA NY | 45 Bond St.New York NY 10012 | Phone:646.475.2506 | Email:nybookings@gjelina.com | Hours:Weekend Brunch: 10am-2:30pmAfternoon Menu: Weekends 2:30-5pmDinner: Daily 5:30-10:00pm | MAKE A RESERVATION",
+      "typography": {
+        "fontFamily": "Anton",
+        "fontWeight": 400,
+        "fontSize": 56,
+        "lineHeight": 62
+      },
+      "layout": {
+        "position": "1126px from the top, 1091px tall, 83% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "background",
+          "url": "https://images.getbento.com/accounts/45878c717a0379c3bf4a7f4912554929/media/images/75352Copy-of-Gjelina_Exterior_sunset-9-min1.jpg?w=5400&fit=max&auto=compress,format&cs=origin",
+          "alt": "GJELINA VENICE (564x395)"
+        },
+        {
+          "kind": "background",
+          "url": "https://images.getbento.com/accounts/45878c717a0379c3bf4a7f4912554929/media/images/57104Gjelina_Events_2020-0306_table_CarlaChoyMargotLanden_0094-1-min1.jpg?w=5400&fit=max&auto=compress,format&cs=origin",
+          "alt": "GJELINA VENICE (564x395)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on a"
+        },
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Gjelina Las Vegas\". Detected motion: Transition on color."
+    },
+    {
+      "id": "gjelina-com-4",
+      "name": "Gjelina Las Vegas",
+      "order": 4,
+      "purpose": "Section 4 of 6 on the live page.",
+      "copy": "Gjelina Las Vegas | 3355 Las Vegas Boulevard SouthLas Vegas Nevada (NV) 89113 | Phone:702.414.6333 | Email:reservationsgjelinalv@gjelina.com | Hours:Sunday-Thursday: 11am-10pmFriday-Saturday: 11am-11pm | MAKE A RESERVATION | Gjelina Take Away | 1427 Abbot Kinney Blvd.Venice CA 90291 | Phone:310.392.7575 | Hours:Open dailyBreakfast 7-11:30amLunch / Dinner 11:30am-9pm | ORDER TO-GO + DELIVERY",
+      "typography": {
+        "fontFamily": "Anton",
+        "fontWeight": 400,
+        "fontSize": 56,
+        "lineHeight": 62
+      },
+      "layout": {
+        "position": "2217px from the top, 1004px tall, 83% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "background",
+          "url": "https://images.getbento.com/accounts/45878c717a0379c3bf4a7f4912554929/media/images/27797gjelina-las-vegas.jpg?w=5400&fit=max&auto=compress,format&cs=origin",
+          "alt": "Gjelina Las Vegas (564x395)"
+        },
+        {
+          "kind": "background",
+          "url": "https://images.getbento.com/accounts/45878c717a0379c3bf4a7f4912554929/media/images/51321Snapinsta.app_455920357_1226637185029823_5115038705732553441_n_1080-1.jpg?w=5400&fit=max&auto=compress,format&cs=origin",
+          "alt": "Gjelina Las Vegas (564x395)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on a"
+        },
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Gjelina Hotel\". Detected motion: Transition on color."
+    },
+    {
+      "id": "gjelina-com-5",
+      "name": "Gjelina Hotel",
+      "order": 5,
+      "purpose": "Section 5 of 6 on the live page.",
+      "copy": "Gjelina Hotel | 15 Rose AveVenice CA 90291 | Reception:323.515.1215 | Cell:310.936.2146 | Email:frontdesk@gjelinahotel.com | BOOK A STAY",
+      "typography": {
+        "fontFamily": "Anton",
+        "fontWeight": 400,
+        "fontSize": 56,
+        "lineHeight": 62
+      },
+      "layout": {
+        "position": "3221px from the top, 914px tall, 83% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "background",
+          "url": "https://images.getbento.com/accounts/45878c717a0379c3bf4a7f4912554929/media/images/163492024-HotelVirorrja-ErinCorrigan-12-copy.jpg?w=5400&fit=max&auto=compress,format&cs=origin",
+          "alt": "Gjelina Hotel (564x395)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on a"
+        },
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "note": "Hover or state change on a"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"THE GJELINA GROUP\". Detected motion: none."
+    },
+    {
+      "id": "gjelina-com-6",
+      "name": "THE GJELINA GROUP",
+      "order": 6,
+      "purpose": "Section 6 of 6 on the live page.",
+      "copy": "THE GJELINA GROUP | Built on the foundation of a family, Gjelina Group creates hospitality experiences delivered from a place of purpose, with simplicity. Named after founder Fran Camaj’s mother, Gjelina opened on Abbot Kinney Boulevard in 2008, serving locally-sourced, produce-forward food and becoming a staple in the Venice community. | Since then, our businesses have evolved with our neighborhood — with our menus guided by conversations and long-standing relationships with Southern California farmers, local ranchers, fishermen, and co-ops. | In Venice we now own and operate our restaurant Gjelina, Gjelina Take Away, Gjelina Hotel, Gjusta (our deli-bakery-cafe), Gjusta Goods (our retail store), Gjusta Grocer (our market & grocery), and Gjusta Flower Shop.",
+      "typography": {
+        "fontFamily": "Anton",
+        "fontWeight": 400,
+        "fontSize": 44,
+        "lineHeight": 48
+      },
+      "layout": {
+        "position": "5901px from the top, 396px tall, 83% of the 1440px window",
+        "beside": "Single centred column",
+        "structure": "block, 4 visible blocks"
+      },
+      "assets": [],
+      "motions": [],
+      "transitionToNext": "End of page."
+    }
+  ]
+}

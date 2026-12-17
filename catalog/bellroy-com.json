@@ -1,0 +1,784 @@
+{
+  "id": "bellroy-com",
+  "slug": "bellroy-com",
+  "name": "Bellroy",
+  "category": "E-commerce",
+  "tagline": "Bellroy puts its heart, soul and countless design hours into helping the world carry with simplicity and ease.",
+  "description": "Bellroy puts its heart, soul and countless design hours into helping the world carry with simplicity and ease. Every piece has been deeply considered, for the best of life's little moments. 10 top-level sections, 5 colour tokens and 2 font families, read from the live DOM.",
+  "url": "https://bellroy.com/",
+  "poster": "/previews/bellroy-com.jpg",
+  "video": "/previews/bellroy-com.mp4",
+  "videoMaster": "/previews/bellroy-com-master.mp4",
+  "fullPage": "/previews/bellroy-com-full.jpg",
+  "kind": "live",
+  "credit": "Study of bellroy.com, captured 2026-12-10. Design and copy belong to bellroy.com.",
+  "capturedAt": "2026-12-10T19:56:40.011Z",
+  "stack": {
+    "framework": "No framework detected",
+    "styling": "Custom CSS",
+    "animation": "CSS transitions and animations",
+    "cms": "No CMS detected",
+    "fontSource": "System fonts",
+    "hosting": "Unknown hosting"
+  },
+  "design": {
+    "colors": [
+      {
+        "name": "Paper",
+        "hex": "#F7F7F7",
+        "role": "Page background"
+      },
+      {
+        "name": "Ink",
+        "hex": "#000000",
+        "role": "Body text"
+      },
+      {
+        "name": "Orange",
+        "hex": "#CD4C20",
+        "role": "Accent, buttons and links"
+      },
+      {
+        "name": "Light Paper",
+        "hex": "#FFFFFF",
+        "role": "Secondary surface"
+      },
+      {
+        "name": "Grey",
+        "hex": "#9B9B9B",
+        "role": "Secondary text"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "GT Ultra",
+        "weights": [
+          300,
+          400,
+          700,
+          800,
+          900
+        ],
+        "role": "Headings and body",
+        "usage": "474 visible elements (a, div, bellroy-time-format, bellroy-flag-emoji)",
+        "source": "System or custom font stack"
+      },
+      {
+        "family": "Lucida Console",
+        "weights": [
+          400
+        ],
+        "role": "Body, labels and buttons",
+        "usage": "1 visible elements (span)",
+        "source": "System or custom font stack"
+      }
+    ],
+    "typeScale": [
+      {
+        "level": "H2",
+        "fontFamily": "GTUltra",
+        "fontWeight": 900,
+        "size": 70,
+        "lineHeight": 77,
+        "letterSpacing": 0,
+        "usage": "uppercase · \"Carry smart.Move free.Go far.\""
+      },
+      {
+        "level": "H3",
+        "fontFamily": "GTUltra",
+        "fontWeight": 300,
+        "size": 13,
+        "lineHeight": 16,
+        "letterSpacing": 0.33,
+        "usage": "normal case · \"Need a gift? See our top picks.\""
+      },
+      {
+        "level": "Body",
+        "fontFamily": "GTUltra",
+        "fontWeight": 400,
+        "size": 11,
+        "lineHeight": 16,
+        "letterSpacing": 0.28,
+        "usage": "normal case · \"You are signing up to receive product updates and newsletters. By sign\""
+      },
+      {
+        "level": "Caption",
+        "fontFamily": "GTUltra",
+        "fontWeight": 800,
+        "size": 21,
+        "lineHeight": 21,
+        "letterSpacing": 0.33,
+        "usage": "normal case · \"Tech\""
+      }
+    ],
+    "spacing": [
+      {
+        "token": "1",
+        "px": 4,
+        "usage": "Seen 214 times as padding or gap"
+      },
+      {
+        "token": "2",
+        "px": 7,
+        "usage": "Seen 137 times as padding or gap"
+      },
+      {
+        "token": "3",
+        "px": 14,
+        "usage": "Seen 132 times as padding or gap"
+      },
+      {
+        "token": "4",
+        "px": 21,
+        "usage": "Seen 65 times as padding or gap"
+      },
+      {
+        "token": "5",
+        "px": 5,
+        "usage": "Seen 31 times as padding or gap"
+      },
+      {
+        "token": "6",
+        "px": 42,
+        "usage": "Seen 26 times as padding or gap"
+      }
+    ],
+    "radii": [
+      {
+        "token": "md",
+        "px": 5,
+        "usage": "Seen 45 times"
+      },
+      {
+        "token": "sm",
+        "px": 11,
+        "usage": "Seen 26 times"
+      },
+      {
+        "token": "lg",
+        "px": 7,
+        "usage": "Seen 13 times"
+      },
+      {
+        "token": "lg",
+        "px": 4,
+        "usage": "Seen 11 times"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Primary",
+        "background": "#FFFFFF",
+        "text": "#333333",
+        "border": "none",
+        "padding": "14px 21px",
+        "fontSize": 13,
+        "radius": 0,
+        "hover": "No hover style found in computed CSS"
+      },
+      {
+        "name": "Filled",
+        "background": "#CD4C20",
+        "text": "#FFFFFF",
+        "border": "2px solid #CD4C20",
+        "padding": "5px 14px",
+        "fontSize": 12,
+        "radius": 4,
+        "hover": "Transition on color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to for 0.2s cubic-bezier(0.4, 0, 0.2, 1); hover values not readable"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "640px",
+        "px": 640,
+        "note": "Media query found at min-width 640px"
+      },
+      {
+        "name": "768px",
+        "px": 768,
+        "note": "Media query found at min-width 768px"
+      },
+      {
+        "name": "1000px",
+        "px": 1000,
+        "note": "Media query found at min-width 1000px"
+      },
+      {
+        "name": "1025px",
+        "px": 1025,
+        "note": "Media query found at min-width 1025px"
+      },
+      {
+        "name": "1280px",
+        "px": 1280,
+        "note": "Media query found at min-width 1280px"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "bellroy-com-1",
+      "name": "Carry smart.Move free.Go far.",
+      "order": 1,
+      "purpose": "First screen. The page makes its main promise here.",
+      "copy": "homepage.main_banner.cta.bestsellers | Carry smart.Move free.Go far. | Bestsellers | homepage.gifting_2026.main_banner.cta | Wallets on their wish list | Shop slim wallets | homepage.main_banner.cta.shop_backpacks | We’ve got your back | Shop backpacks | Next slide | Go to slide 1 | Go to slide 2 | Go to slide 3",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 900,
+        "fontSize": 70,
+        "lineHeight": 77
+      },
+      "layout": {
+        "position": "213px from the top, 600px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-main-banner-pos-1-desktop.jpg?auto=format&fit=max&w=2500",
+          "alt": "Carry smart.Move free.Go far. (1440x600)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-main-banner-gifting-pos-2-desktop.jpg?auto=format&fit=max&w=2500",
+          "alt": "Hero banner showcase (1440x600)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-main-banner-pos-3-backpacks-desktop.jpg?auto=format&fit=max&w=2500",
+          "alt": "Hero banner showcase (1440x600)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on opacity",
+          "duration": 1,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on bellroy-animate"
+        },
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on a"
+        },
+        {
+          "name": "Transition on opacity",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on button"
+        },
+        {
+          "name": "Transition on all",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on button"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Need a gift? See our top picks.\". Detected motion: Transition on opacity."
+    },
+    {
+      "id": "bellroy-com-2",
+      "name": "Need a gift? See our top picks.",
+      "order": 2,
+      "purpose": "Section 2 of 10 on the live page.",
+      "copy": "Need a gift? See our top picks. New | Need a gift? See our top picks. | Heritage Collection | Upgrade your tech game | Laneway Totes for city striding | Build your perfect travel setup | Lite Tech Kit for sorted cables | Surprisingly slim wallets | Classic designs with modern moves",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 300,
+        "fontSize": 13,
+        "lineHeight": 16
+      },
+      "layout": {
+        "position": "813px from the top, 261px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/highlights-cards-gifting-pos-1.jpg?auto=format&fit=max&w=1920",
+          "alt": "Need a gift? See our top picks. (154x103)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/highlights-cards-heritage-pos-1.jpg?auto=format&fit=max&w=1920",
+          "alt": "Need a gift? See our top picks. (154x103)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/highlights-cards-pos-3.jpg?auto=format&fit=max&w=1920",
+          "alt": "Need a gift? See our top picks. (154x103)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/highlights-cards-pos-2.jpg?auto=format&fit=max&w=1920",
+          "alt": "Need a gift? See our top picks. (154x103)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/highlights-cards-pos-4.jpg?auto=format&fit=max&w=1920",
+          "alt": "Need a gift? See our top picks. (154x103)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/highlights-cards-pos-5.jpg?auto=format&fit=max&w=1920",
+          "alt": "Need a gift? See our top picks. (154x103)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on opacity",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0",
+          "note": "Hover or state change on div"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Section 3\". Detected motion: Transition on opacity."
+    },
+    {
+      "id": "bellroy-com-3",
+      "name": "Section 3",
+      "order": 3,
+      "purpose": "Section 3 of 10 on the live page.",
+      "copy": "We’re committed to moving you through the world with confidence. So wherever you are, we’ll gear you up for... | Smoother travel Upgrade your setup | Smoother travel | Upgrade your setup | Organized workdays Refine your routine | Organized workdays | Refine your routine | Protected tech Defend your devices | Protected tech | Defend your devices | Easier errands Tote smarter | Easier errands | Tote smarter | Prepared adventures Gear up and go | Prepared adventures | Gear up and go | Streamlined studies Set up for success | Streamlined studies | Set up for success | Next slide",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 300,
+        "fontSize": 32,
+        "lineHeight": 42
+      },
+      "layout": {
+        "position": "1074px from the top, 713px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/intent-carousel-travel.jpg?auto=format&fit=max&w=1920",
+          "alt": "Section 3 (320x399)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/intent-carousel-work.jpg?auto=format&fit=max&w=1920",
+          "alt": "Section 3 (320x399)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/Intent-carousel-tech.jpg?auto=format&fit=max&w=1920",
+          "alt": "Section 3 (320x399)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/intent-carousel-cooler-market.jpg?auto=format&fit=max&w=1920",
+          "alt": "Section 3 (320x399)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/intent-carousel-cooler-outdoor.jpg?auto=format&fit=max&w=1920",
+          "alt": "Section 3 (320x399)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/intent-carousel-cooler-campus.jpg?auto=format&fit=max&w=1920",
+          "alt": "Section 3 (320x399)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on opacity",
+          "duration": 1,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on bellroy-animate"
+        },
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on img"
+        },
+        {
+          "name": "Transition on opacity",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on button"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Section 4\". Detected motion: Transition on opacity."
+    },
+    {
+      "id": "bellroy-com-4",
+      "name": "Section 4",
+      "order": 4,
+      "purpose": "Section 4 of 10 on the live page.",
+      "copy": "Next slide | Shop Bestsellers",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 400,
+        "fontSize": 14,
+        "lineHeight": 21
+      },
+      "layout": {
+        "position": "1787px from the top, 624px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on opacity",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on button"
+        },
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on svg"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Gear to suit your style\". Detected motion: Transition on color."
+    },
+    {
+      "id": "bellroy-com-5",
+      "name": "Gear to suit your style",
+      "order": 5,
+      "purpose": "Section 5 of 10 on the live page.",
+      "copy": "Gear to suit your style | Stealthy, efficient, practical | Lightweight, easy, adaptable | Functional, minimal, modern | Rugged, durable, adventure-ready | Timeless, reliable, just right | Colorful, fun, everyday | Low-key, adaptable, city-coded | Next slide | Shop all collections",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 800,
+        "fontSize": 21,
+        "lineHeight": 28
+      },
+      "layout": {
+        "position": "2411px from the top, 652px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-family-carousel-transit.jpg?auto=format&fit=max&w=1920",
+          "alt": "Gear to suit your style (252x478)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-family-carousel-lite.jpg?auto=format&fit=max&w=1920",
+          "alt": "Gear to suit your style (252x478)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-family-carousel-tokyo.jpg?auto=format&fit=max&w=1920",
+          "alt": "Gear to suit your style (252x478)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-family-carousel-venture.jpg?auto=format&fit=max&w=1920",
+          "alt": "Gear to suit your style (252x478)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-family-carousel-classic.jpg?auto=format&fit=max&w=1920",
+          "alt": "Gear to suit your style (252x478)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-family-carousel-cinch.jpg?auto=format&fit=max&w=1920",
+          "alt": "Gear to suit your style (252x478)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on img"
+        },
+        {
+          "name": "Transition on opacity",
+          "duration": 1,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on bellroy-animate"
+        },
+        {
+          "name": "Transition on opacity",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on button"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Section 6\". Detected motion: slide-cycle3."
+    },
+    {
+      "id": "bellroy-com-6",
+      "name": "Section 6",
+      "order": 6,
+      "purpose": "Section 6 of 10 on the live page.",
+      "copy": "As a certified B Corporation, we use business as a force for good. Learn more about us and our purpose. | Read about us | Better with age | Our gear is built to last and love – to day 1000 and beyond. | Considered materials | Leather, crafted | Pause animation",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 400,
+        "fontSize": 25,
+        "lineHeight": 31
+      },
+      "layout": {
+        "position": "3062px from the top, 496px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/isolated-asset-business-prop-grid-bottle-v3.png?auto=format&w=1920",
+          "alt": "Section 6 (400x298)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/isolated-asset-business-prop-grid-fabric-v3.png?auto=format&w=1920",
+          "alt": "Section 6 (400x268)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "slide-cycle3",
+          "duration": 17,
+          "delay": -17,
+          "easing": "ease-in-out",
+          "note": "Runs on div.animate-slide-cycle3, infinite"
+        },
+        {
+          "name": "slide-cycle3-body",
+          "duration": 17,
+          "delay": -17,
+          "easing": "ease-in-out",
+          "note": "Runs on p.text-lg, infinite"
+        },
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on svg"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Lights. Camera. Action.\". Detected motion: Transition on opacity."
+    },
+    {
+      "id": "bellroy-com-7",
+      "name": "Lights. Camera. Action.",
+      "order": 7,
+      "purpose": "Section 7 of 10 on the live page.",
+      "copy": "Lights. Camera. Action. | Play video | Our most-gifted gear | Shop gifting | The sweet sounds of Heritage | Shop Heritage Collection | Get packed with us | Shop the Lite Travel Pack | BTS with photographer Brook | Shop Venture Collection | Tech organization? Lite work. | Shop the Lite Tech Kit | Next slide",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 800,
+        "fontSize": 21,
+        "lineHeight": 28
+      },
+      "layout": {
+        "position": "3558px from the top, 775px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "background",
+          "url": "https://img.youtube.com/vi/v_CVXdc2NGI/maxresdefault.jpg",
+          "alt": "Lights. Camera. Action. (322x572)"
+        },
+        {
+          "kind": "background",
+          "url": "https://img.youtube.com/vi/fDGcwmrs9Ao/maxresdefault.jpg",
+          "alt": "Lights. Camera. Action. (322x572)"
+        },
+        {
+          "kind": "background",
+          "url": "https://img.youtube.com/vi/yE9-4ZDWuPM/maxresdefault.jpg",
+          "alt": "Lights. Camera. Action. (322x572)"
+        },
+        {
+          "kind": "background",
+          "url": "https://img.youtube.com/vi/_2JuwS01tQ0/maxresdefault.jpg",
+          "alt": "Lights. Camera. Action. (322x572)"
+        },
+        {
+          "kind": "background",
+          "url": "https://img.youtube.com/vi/o2QvXjfh3yc/maxresdefault.jpg",
+          "alt": "Lights. Camera. Action. (322x572)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on opacity",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on button"
+        },
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on svg"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Like. Comment. Aspire.\". Detected motion: Transition on color."
+    },
+    {
+      "id": "bellroy-com-8",
+      "name": "Like. Comment. Aspire.",
+      "order": 8,
+      "purpose": "Section 8 of 10 on the live page.",
+      "copy": "Like. Comment. Aspire. | Join us: | Instagram | TikTok | Facebook | YouTube",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 800,
+        "fontSize": 21,
+        "lineHeight": 28
+      },
+      "layout": {
+        "position": "4333px from the top, 588px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/instagram-social-carousel-image-1.jpg?auto=format&fit=max&w=1920",
+          "alt": "Like. Comment. Aspire. (254x389)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/instagram-social-carousel-image-2.jpg?auto=format&fit=max&w=1920",
+          "alt": "Like. Comment. Aspire. (254x254)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/instagram-social-carousel-image-3.jpg?auto=format&fit=max&w=1920",
+          "alt": "Like. Comment. Aspire. (120x120)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/instagram-social-carousel-image-4.jpg?auto=format&fit=max&w=1920",
+          "alt": "Like. Comment. Aspire. (120x120)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/instagram-social-carousel-image-5.jpg?auto=format&fit=max&w=1920",
+          "alt": "Like. Comment. Aspire. (120x120)"
+        },
+        {
+          "kind": "image",
+          "url": "https://bellroy-cms-images.imgix.net/homepage-demand-creation-2026/instagram-social-carousel-image-6.jpg?auto=format&fit=max&w=1920",
+          "alt": "Like. Comment. Aspire. (120x120)"
+        }
+      ],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on img"
+        },
+        {
+          "name": "Transition on opacity",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on button"
+        }
+      ],
+      "transitionToNext": "Scroll continues into \"Section 9\". Detected motion: none."
+    },
+    {
+      "id": "bellroy-com-9",
+      "name": "Section 9",
+      "order": 9,
+      "purpose": "Section 9 of 10 on the live page.",
+      "copy": "Designed in Australia | Extended returns | 4.9-star Google rating | B Corp since 2015",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 400,
+        "fontSize": 14,
+        "lineHeight": 21
+      },
+      "layout": {
+        "position": "4921px from the top, 205px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 1 visible blocks"
+      },
+      "assets": [],
+      "motions": [],
+      "transitionToNext": "Scroll continues into \"Section 10\". Detected motion: Transition on color."
+    },
+    {
+      "id": "bellroy-com-10",
+      "name": "Section 10",
+      "order": 10,
+      "purpose": "Section 10 of 10 on the live page.",
+      "copy": "Sign up for new releases and subscriber exclusives | Submit | You are signing up to receive product updates and newsletters. By signing up, you are consenting to our privacy policy but you can opt out at any time. | privacy policy | Instagram | Facebook | YouTube | LinkedIn | Pinterest | TikTok | Carryology | HELP | Customer Care | Shipping & Returns | Extended warranties | Luggage repair program | Cleaning & Care | Contact Us | Terms & Conditions | Privacy Policy | Cookie Policy | Web Accessibility Statement | Shop Products | Shop All Products | Backpacks | Crossbody Bags | Bags & Luggage | Phone Cases | Wallets | Passport Holders | RFID Protected | Travel | Key Holders | Accessories | Navigate the range | Collections | Bestsellers | New Releases | The Outlet | Coming Soon | ABOUT | Our Story | Our Materials | Responsible Business | Good Business Update | Journal | Collaborations | Stores & Stockists | Affiliate Program | Corporate Gifting | Students & Graduates | Creators | Press | Careers | Sitemap | Got a question? Contact support@bellroy.com | support@bellroy.com",
+      "typography": {
+        "fontFamily": "GTUltra",
+        "fontWeight": 400,
+        "fontSize": 11,
+        "lineHeight": 16
+      },
+      "layout": {
+        "position": "5126px from the top, 724px tall, 100% of the 1440px window",
+        "beside": "Full width, stacked content",
+        "structure": "block, 2 visible blocks"
+      },
+      "assets": [],
+      "motions": [
+        {
+          "name": "Transition on color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4",
+          "note": "Hover or state change on button"
+        },
+        {
+          "name": "Transition on transform",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on div"
+        },
+        {
+          "name": "Transition on background",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease",
+          "note": "Hover or state change on input"
+        },
+        {
+          "name": "Transition on background-color",
+          "duration": 0,
+          "delay": 0,
+          "easing": "ease-out",
+          "note": "Hover or state change on button"
+        }
+      ],
+      "transitionToNext": "End of page."
+    }
+  ]
+}
