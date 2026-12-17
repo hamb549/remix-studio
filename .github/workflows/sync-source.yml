@@ -1,0 +1,31 @@
+name: Sync source
+
+on:
+  workflow_dispatch:
+    inputs:
+      tarball_url:
+        description: URL of the source tarball
+        required: true
+      message:
+        description: Commit message
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply tarball and push
+        env:
+          TARBALL_URL: ${{ inputs.tarball_url }}
+          COMMIT_MESSAGE: ${{ inputs.message }}
+        run: |
+          curl -fsSL --retry 3 "$TARBALL_URL" -o /tmp/source.tgz
+          tar -xzf /tmp/source.tgz -C .
+          rm -f fetch-source.mjs
+          git add -A
+          git -c user.name="Remix Studio" -c user.email="sync@users.noreply.github.com" commit -m "$COMMIT_MESSAGE" || echo "No changes"
+          git push
