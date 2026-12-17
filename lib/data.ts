@@ -20,9 +20,12 @@ export interface TemplateSummary {
   video: string;
   framework: string;
   sectionCount: number;
-  kind: "live" | "sample" | "designed";
+  kind: "live" | "sample" | "designed" | "catalog";
   credit?: string;
   sceneId?: string;
+  /** Catalog templates only: silent clip or animated still for the card. */
+  gif?: string;
+  free?: boolean;
 }
 
 export function toSummary(template: Template): TemplateSummary {
@@ -35,9 +38,11 @@ export function toSummary(template: Template): TemplateSummary {
     video: template.video,
     framework: template.stack.framework,
     sectionCount: template.sections.length,
-    kind: template.kind === "live" ? "live" : template.kind === "designed" ? "designed" : "sample",
+    kind: template.kind === "live" ? "live" : template.kind === "designed" ? "designed" : template.kind === "catalog" ? "catalog" : "sample",
     credit: template.credit,
     sceneId: template.sceneId,
+    gif: template.gif,
+    free: template.free,
   };
 }
 

@@ -1,11 +1,14 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { TemplateCard } from "@/components/template-card";
 import type { TemplateSummary } from "@/lib/data";
 import type { Category } from "@/lib/types";
 
 type CategoryOption = Category | "All";
+
+/** Cards shown per step: keeps the DOM and memory small with a large catalog. */
+const PAGE_SIZE = 24;
 
 export function Gallery({
   templates,
@@ -16,6 +19,11 @@ export function Gallery({
 }) {
   const [query, setQuery] = useState("");
   const [active, setActive] = useState<CategoryOption>("All");
+  const [visible, setVisible] = useState(PAGE_SIZE);
+
+  useEffect(() => {
+    setVisible(PAGE_SIZE);
+  }, [query, active]);
 
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -149,13 +157,29 @@ export function Gallery({
         </div>
 
         {filtered.length > 0 ? (
-          <ul className="mt-5 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 xl:grid-cols-3">
-            {filtered.map((template) => (
-              <li key={template.slug}>
-                <TemplateCard template={template} />
-              </li>
-            ))}
-          </ul>
+          <>
+            <ul className="mt-5 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 xl:grid-cols-3">
+              {filtered.slice(0, visible).map((template) => (
+                <li key={template.slug}>
+                  <TemplateCard template={template} />
+                </li>
+              ))}
+            </ul>
+            {visible < filtered.length ? (
+              <div className="mt-10 flex flex-col items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setVisible((count) => count + PAGE_SIZE)}
+                  className="inline-flex h-12 items-center rounded-full border border-line bg-raise px-6 text-sm font-medium transition-colors hover:border-ink/25"
+                >
+                  Show {Math.min(PAGE_SIZE, filtered.length - visible)} more
+                </button>
+                <p className="text-[13px] text-soft">
+                  {visible} of {filtered.length} shown
+                </p>
+              </div>
+            ) : null}
+          </>
         ) : (
           <div className="mt-10 rounded-card border border-line bg-raise px-6 py-16 text-center">
             <p className="text-[17px] font-medium">No templates match that.</p>

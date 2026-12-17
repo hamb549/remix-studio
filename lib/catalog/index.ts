@@ -1,10 +1,12 @@
 import type { Template } from "@/lib/types";
+import { withCoreDetails } from "./details";
 import { designedTemplates } from "./designed";
 import { liveTemplates } from "./live";
 import { studioNovak } from "./creative";
 import { objetCeramics } from "./product";
 import { aurora } from "./restaurant";
 import { theQuarterly } from "./studio";
+import { buildMotionsiteTemplate, motionsiteRecords } from "./motionsites/build";
 
 /**
  * Four hand-written samples, kept so the gallery still has variety when a live
@@ -19,12 +21,25 @@ const samples: Template[] = [aurora, studioNovak, objetCeramics, theQuarterly].m
   }),
 );
 
+/** Original Remix Studio templates, live captures and samples. */
+const baseTemplates: Template[] = [...liveTemplates, ...samples, ...designedTemplates];
+
+const baseSlugs = new Set(baseTemplates.map((template) => template.slug));
+
 /**
- * The catalog: real sites captured by `npm run extract`, the hand-written
- * samples, then the 26 original full-page templates. This is the single source
- * of truth for local mode and supabase/seed.sql.
+ * Every motionsites.ai listing, rebuilt as a full template. Slugs stay equal
+ * to the motionsites id unless one of our own templates already uses it.
  */
-export const templates: Template[] = [...liveTemplates, ...samples, ...designedTemplates];
+const catalogTemplates: Template[] = motionsiteRecords.map((record) => {
+  const slug = baseSlugs.has(record.slug) ? `${record.slug}-site` : record.slug;
+  return buildMotionsiteTemplate(slug === record.slug ? record : { ...record, slug });
+});
+
+/**
+ * The catalog: live captures, samples, 26 original templates and the full
+ * motionsites.ai catalog. Single source of truth for local mode and seed.sql.
+ */
+export const templates: Template[] = [...baseTemplates, ...catalogTemplates].map(withCoreDetails);
 
 export function findTemplate(slug: string): Template | undefined {
   return templates.find((template) => template.slug === slug);

@@ -19,6 +19,9 @@ export const CATEGORIES = [
   "Fintech",
   "Travel",
   "Fashion",
+  "Real Estate",
+  "Health & Wellness",
+  "Automotive",
 ] as const;
 
 export type Category = (typeof CATEGORIES)[number];
@@ -176,8 +179,16 @@ export interface Template {
   videoMaster?: string;
   /** Full-page capture, if one was recorded. */
   fullPage?: string;
-  /** "live" means extracted from the real URL; "designed" means an original Remix Studio template. */
-  kind?: "live" | "sample" | "designed";
+  /** "live" means extracted from the real URL; "designed" means an original Remix Studio template; "catalog" means a motionsites.ai listing. */
+  kind?: "live" | "sample" | "designed" | "catalog";
+  /** Embedded live preview URL (catalog templates). */
+  previewUrl?: string;
+  /** Silent preview clip for card hover (catalog templates). */
+  gif?: string;
+  /** Extra core detail groups. Built for every template by lib/catalog/details.ts. */
+  core?: CoreDetails;
+  /** Catalog templates: true when the listing is marked free. */
+  free?: boolean;
   /** One-line credit to the original site. */
   credit?: string;
   /** Prompt-preview scene id, used by designed templates for their live preview. */
@@ -189,6 +200,47 @@ export interface Template {
   sections: TemplateSection[];
   /** ISO date of the extraction that produced this record. */
   capturedAt: string;
+}
+
+export interface BrandVoice {
+  tone: string;
+  personality: string[];
+  audience: string;
+  promise: string;
+}
+
+export interface MediaPlan {
+  images: string;
+  video: string;
+  icons: string;
+  logo: string;
+}
+
+export interface AccessibilityNotes {
+  contrast: string;
+  keyboard: string;
+  reducedMotion: string;
+  altText: string;
+}
+
+export interface SeoMeta {
+  title: string;
+  description: string;
+  keywords: string[];
+}
+
+/** Core detail groups added on top of the design system and sections. */
+export interface CoreDetails {
+  brandVoice: BrandVoice;
+  mediaPlan: MediaPlan;
+  accessibility: AccessibilityNotes;
+  seo: SeoMeta;
+  components: string[];
+  responsive: string[];
+  libraries: string[];
+  doNots: string[];
+  /** Where the values come from: "observed" on the page, or "filled" for a sensible fit. */
+  origin: "observed" | "filled" | "catalog";
 }
 
 export interface BrandKit {

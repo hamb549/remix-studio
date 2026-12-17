@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { Badge } from "@/components/ui/badge";
 import { ScenePreview } from "@/components/scene-preview";
+import { CatalogMedia } from "@/components/catalog-media";
 import type { TemplateSummary } from "@/lib/data";
 
 // At most four cards play at once, even on a wide screen.
@@ -72,8 +73,15 @@ export function TemplateCard({ template }: { template: TemplateSummary }) {
       aria-label={`${template.name}, ${template.category}, ${template.sectionCount} sections. Open the study.`}
     >
       <div className="relative overflow-hidden rounded-card bg-panel ring-1 ring-line/70">
-        <div className="aspect-[16/10] overflow-hidden">
-          {template.kind === "designed" && template.sceneId ? (
+        <div className="relative aspect-[16/10] overflow-hidden">
+          {template.kind === "catalog" ? (
+            <CatalogMedia
+              poster={template.poster}
+              video={template.video || undefined}
+              gif={template.gif || undefined}
+              name={template.name}
+            />
+          ) : template.kind === "designed" && template.sceneId ? (
             <div className="size-full transition-transform duration-700 ease-out group-hover:scale-[1.025] motion-reduce:transform-none">
               <ScenePreview sceneId={template.sceneId} title={template.name} interactive={false} />
             </div>
@@ -108,6 +116,10 @@ export function TemplateCard({ template }: { template: TemplateSummary }) {
             ) : template.kind === "designed" ? (
               <span className="rounded-full bg-canvas/90 px-2.5 py-1 text-[13px] font-medium text-soft shadow-soft backdrop-blur">
                 Template
+              </span>
+            ) : template.kind === "catalog" ? (
+              <span className="rounded-full bg-canvas/90 px-2.5 py-1 text-[13px] font-medium text-soft shadow-soft backdrop-blur">
+                Live site
               </span>
             ) : (
               <span className="rounded-full bg-canvas/90 px-2.5 py-1 text-[13px] font-medium text-accent shadow-soft backdrop-blur">

@@ -92,6 +92,24 @@ const HEADLINES: Record<Category, string[]> = {
     "A small collection, made slowly.",
     "Quiet clothes with a clear line.",
   ],
+  "Real Estate": [
+    "A home with room to breathe.",
+    "Quiet streets, considered spaces.",
+    "Find your next address.",
+    "Homes shown clearly, priced honestly.",
+  ],
+  "Health & Wellness": [
+    "Feel better, one small step at a time.",
+    "Care that fits your day.",
+    "Steadier nights. Calmer days.",
+    "A plan you can actually keep.",
+  ],
+  Automotive: [
+    "Built for the long road.",
+    "Every number, earned.",
+    "The drive is the point.",
+    "Engineered to feel alive.",
+  ],
 };
 
 const SUBHEADS: Record<Category, string[]> = {
@@ -149,6 +167,21 @@ const SUBHEADS: Record<Category, string[]> = {
     "A small atelier making a seasonal collection in natural cloth, cut and finished by hand.",
     "Twelve looks, made in short runs so every piece gets the time it needs.",
     "Quiet tailoring for evenings, weekends and the years in between.",
+  ],
+  "Real Estate": [
+    "Thoughtful homes in quiet streets, with plans, surveys and running costs shown up front.",
+    "Local agents who know every street, and viewings you can book in a day.",
+    "Homes chosen for light, space and a sense of place, priced without games.",
+  ],
+  "Health & Wellness": [
+    "Gentle programmes and real practitioners for sleep, movement and calm, built around a normal week.",
+    "Start with five simple questions and get matched to the right guide.",
+    "Practical care that meets you where you are, in person or at home.",
+  ],
+  Automotive: [
+    "Instant torque, a planted chassis and a cabin made for distance.",
+    "Book a drive with a local dealer and take the route you like.",
+    "Clear specs, honest pricing and service that keeps it on the road.",
   ],
 };
 
@@ -208,6 +241,21 @@ const ABOUT: Record<Category, string[]> = {
     "Natural cloth is cut, sewn and finished by a small team, with repairs offered for life.",
     "Collections stay small so every look can be properly made.",
   ],
+  "Real Estate": [
+    "The agency handles sales and lettings for a small set of characterful homes.",
+    "Every listing includes a full home report: floor plan, survey notes and running costs.",
+    "Agents live locally and visit every home before it goes on the market.",
+  ],
+  "Health & Wellness": [
+    "The practice brings together practitioners for sleep, movement and stress care under one roof.",
+    "Programmes last four weeks and fit around work and family.",
+    "Sessions are guided by qualified practitioners and reviewed every week.",
+  ],
+  Automotive: [
+    "The range is built around one platform: efficient, fast and safe on every trim.",
+    "Every dealer holds demonstration models for a proper test drive.",
+    "Service plans and parts are handled by the same team that built the car.",
+  ],
 };
 
 const SERVICES: Record<Category, RemixService[]> = {
@@ -266,6 +314,21 @@ const SERVICES: Record<Category, RemixService[]> = {
     { title: "Made to order", description: "Choose your size and cloth; we cut and sew it for you." },
     { title: "Repairs for life", description: "Free repairs on every piece, for as long as you wear it." },
   ],
+  "Real Estate": [
+    { title: "Featured homes", description: "A short list of homes that passed our survey check." },
+    { title: "Full home reports", description: "Plans, surveys and running costs in one place." },
+    { title: "Viewings in a day", description: "Book and visit the same week, with a local agent." },
+  ],
+  "Health & Wellness": [
+    { title: "Sleep reset", description: "Four weeks of simple habits for steadier nights." },
+    { title: "Daily movement", description: "Short guided sessions for every body and schedule." },
+    { title: "Stress care", description: "Practical tools and check-ins with a practitioner." },
+  ],
+  Automotive: [
+    { title: "Model showcase", description: "Every trim and colour, with real performance numbers." },
+    { title: "Spec sheet", description: "Range, charge time, safety and running costs." },
+    { title: "Book a drive", description: "Pick a dealer and a time; we bring the car." },
+  ],
 };
 
 const CTA_DEFAULTS: Record<Category, string> = {
@@ -280,6 +343,9 @@ const CTA_DEFAULTS: Record<Category, string> = {
   Fintech: "Open an account",
   Travel: "Plan my trip",
   Fashion: "Shop the collection",
+  "Real Estate": "Book a viewing",
+  "Health & Wellness": "Start your plan",
+  Automotive: "Book a drive",
 };
 
 const CATEGORY_NOUN: Record<Category, string> = {
@@ -294,6 +360,9 @@ const CATEGORY_NOUN: Record<Category, string> = {
   Fintech: "app",
   Travel: "travel company",
   Fashion: "atelier",
+  "Real Estate": "estate agency",
+  "Health & Wellness": "wellness practice",
+  Automotive: "car maker",
 };
 
 export function generateContent(
